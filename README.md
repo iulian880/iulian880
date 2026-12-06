@@ -35,7 +35,7 @@
 
 **Software Engineer (AI-Native Workflow)** with a **B.Sc. in Applied Computer Science** and **5+ years of Fortune Global 500 financial accounting experience** — combining business-domain fluency with spec-driven architecture and end-to-end delivery across **C# / .NET 10**, **Python**, and **React / TypeScript**.
 
-- **AI-Native, Spec-Driven Workflow:** I own the problem framing, system architecture, business/risk rules, failure-mode design, and verification strategy, while orchestrating AI coding agents (Claude Code) to ship rapidly across multiple ecosystems without sacrificing reliability.
+- **AI-Native, Spec-Driven Workflow:** I own the problem framing, system architecture, business/risk rules, failure-mode design, and verification strategy, while orchestrating AI coding agents to ship rapidly across multiple ecosystems without sacrificing reliability.
 - **Proven Business Impact:** Built and shipped internal SAP & finance automation tools (**Sapilot** + companion reconciliation utilities) that **reclaimed 1,000+ hours/year** in live corporate operations — without admin rights, external RPA licenses, or SAP Scripting.
 - **Production Engineering Rigor:** Every system is backed by clean architecture, crash-safe persistence (`SQLite WAL`), CI pipelines, and **2,451+ automated tests** (`1,486` private in Sapilot · `965` public across Finance OS, TGMT5 & NotiRelay).
 - **Target Full-Time Roles:** Software Engineer (`.NET / C#`, `Python`, `Enterprise Automation`, `Product / Full-Stack`, `AI-Native Engineering`) · **EU Citizen** · **English (C1)**, **Romanian (Native)**, **German (B1)** · **Remote (EU)** or **Timișoara (Hybrid / On-site)**.
@@ -424,7 +424,7 @@ Editorial bilingual (**English / Romanian**) storefront and interactive ordering
 
 ## How I Engineer Software
 
-- **AI-native, spec-driven delivery:** I combine a B.Sc. in Applied Computer Science and 5+ years of enterprise finance operations with AI coding agents (Claude Code) to ship rapidly across .NET, Python, and React/TypeScript — keeping direct human ownership over problem framing, architecture, business/risk rules, failure handling, and verification.
+- **AI-native, spec-driven delivery:** I combine a B.Sc. in Applied Computer Science and 5+ years of enterprise finance operations with AI coding agents to ship rapidly across .NET, Python, and React/TypeScript — keeping direct human ownership over problem framing, architecture, business/risk rules, failure handling, and verification.
 - **Fail-closed by default:** Ambiguous trading signals escalate to manual review instead of guessing (`tgmt5`); unexpected SAP dialogs and unverified status icons halt fail-closed and offer safe step resume (`Sapilot`); missed notifications wait for explicit confirmation (`noti-relay`).
 - **Idempotency & crash recovery first:** Every order commits to SQLite WAL before broker dispatch (`tgmt5`); SAP/ServiceNow runs persist granular closure checkpoints in SQLite WAL and verify PDF attachments byte-for-byte (`Sapilot`); persistent queues swap atomically (`noti-relay`); SQL migrations enforce checksums inside per-migration transactions (`finance-os`).
 - **Deterministic core, automated verification:** Business logic, risk rules, parsers, and scheduling stay decoupled from UI and external I/O so they run in fast automated suites (**2,451+ automated tests** — `1,486` private enterprise in Sapilot + `965` public across Finance OS, TGMT5 & NotiRelay, plus Lighthouse 100 browser checks on `food-heals`).
@@ -436,7 +436,7 @@ Editorial bilingual (**English / Romanian**) storefront and interactive ordering
 
 | Domain | Technologies & Craft |
 |---|---|
-| **AI-Native Workflow** | Agentic & AI-assisted engineering (Claude Code, LLM workflows), spec-driven design, failure-mode modeling, automated QA |
+| **AI-Native Workflow** | Agentic & AI-assisted engineering (LLM coding agents & workflows), spec-driven design, failure-mode modeling, automated QA |
 | **Stacks (AI-Assisted Delivery)** | C# (.NET 10), Python (3.12+), TypeScript, JavaScript, SQL, VBA |
 | **Desktop & Web UI** | WPF (MVVM), PySide6 / Qt, React 19, Vite, Tailwind CSS v4, HTML5 Canvas, GSAP, WCAG AA accessibility |
 | **Data & Persistence** | SQLite (WAL, full-text search, transactional migrations), SQLAlchemy, Alembic |
