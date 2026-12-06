@@ -40,9 +40,9 @@ From there, I went all-in on software engineering — designing and shipping sta
   </picture>
 </div>
 
-### [`Sapilot (v2.4.1)`](https://github.com/iulian880/sapilot) — Standalone Windows SAP GUI, ServiceNow & Billing Automation Engine
-[![CI](https://github.com/iulian880/sapilot/actions/workflows/ci.yml/badge.svg)](https://github.com/iulian880/sapilot/actions/workflows/ci.yml)
-[![Latest Release](https://img.shields.io/badge/release-v2.4.1-38BDF8?style=flat&labelColor=0F1629)](https://github.com/iulian880/sapilot/releases/latest)
+### `Sapilot (v2.4.1)` — Standalone Windows SAP GUI, ServiceNow & Billing Automation Engine
+![Private Enterprise Repo](https://img.shields.io/badge/repository-Private%20Enterprise-6366F1?style=flat&labelColor=0F1629)
+![Release v2.4.1](https://img.shields.io/badge/release-v2.4.1-38BDF8?style=flat&labelColor=0F1629)
 ![.NET 10 WPF | Win32](https://img.shields.io/badge/.NET%2010-WPF%20%7C%20Win32-512BD4?logo=dotnet&logoColor=white)
 ![Tests: 1,486](https://img.shields.io/badge/tests-1%2C486%20passing-238636)
 ![Zero SAP Scripting](https://img.shields.io/badge/SAP%20GUI%20Scripting-Not%20Required-F59E0B)
@@ -55,23 +55,23 @@ Full ground-up migration of the legacy Excel/VBA **Robot SAP** workbook into a *
 - **Lossless SQLite WAL Recovery, SENTRY & Rich Black Box Diagnostics:** Strict `TEST`/`REAL` confirmation cards, `Pause`/hot-corner kill switch, autonomous idle-triggered **SENTRY** monitor, event-driven Win32 workflow recorder with floating HUD, and 8-report **Black Box** bundles (`timings.txt`, `outlook.txt`, `servicenow.txt`, `campuri_extrase.txt`, `binder_plan.txt`, `config_timpi.txt`, `ferestre_win32.txt` + screenshots) on every stop.
 
 <p align="center">
-  <a href="https://github.com/iulian880/sapilot">
-    <img src="https://raw.githubusercontent.com/iulian880/sapilot/main/docs/assets/sapilot-banner.png" alt="Sapilot — Automated SAP Billing Engine (WPF / .NET 10)" width="100%" />
+  <a href="./assets/sapilot/sapilot-banner.png">
+    <img src="./assets/sapilot/sapilot-banner.png" alt="Sapilot — Automated SAP Billing Engine (WPF / .NET 10)" width="100%" />
   </a>
 </p>
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/iulian880/sapilot">
-        <img src="https://raw.githubusercontent.com/iulian880/sapilot/main/docs/manual/img/03-pupitru-test.png" alt="Sapilot — Liquid Prism Pupitru Cockpit" width="100%" />
+      <a href="./assets/sapilot/03-pupitru-test.png">
+        <img src="./assets/sapilot/03-pupitru-test.png" alt="Sapilot — Liquid Prism Pupitru Cockpit" width="100%" />
       </a>
       <br />
       <sub><strong>Sapilot Cockpit (<code>Pupitru</code>)</strong> — Liquid Prism WPF glass UI, 5 adaptive side-by-side breakpoints, pre-flight preview &amp; live batch queue</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/iulian880/sapilot">
-        <img src="https://raw.githubusercontent.com/iulian880/sapilot/main/docs/manual/img/05-confirmare-real.png" alt="Sapilot — Pre-Run REAL Confirmation" width="100%" />
+      <a href="./assets/sapilot/05-confirmare-real.png">
+        <img src="./assets/sapilot/05-confirmare-real.png" alt="Sapilot — Pre-Run REAL Confirmation" width="100%" />
       </a>
       <br />
       <sub><strong>Pre-Run REAL Confirmation &amp; Safe Recovery</strong> — Explicit SAP system, ticket scope &amp; exact side-effects before any write</sub>
@@ -85,15 +85,15 @@ Full ground-up migration of the legacy Excel/VBA **Robot SAP** workbook into a *
   <table>
     <tr>
       <td width="50%" valign="top">
-        <a href="https://github.com/iulian880/sapilot">
-          <img src="https://raw.githubusercontent.com/iulian880/sapilot/main/docs/manual/img/11-rezultate.png" alt="Sapilot Results & Audit Journal" width="100%" />
+        <a href="./assets/sapilot/11-rezultate.png">
+          <img src="./assets/sapilot/11-rezultate.png" alt="Sapilot Results & Audit Journal" width="100%" />
         </a>
         <br />
         <sub><strong>Results &amp; Daily Reporting</strong> — Ticket-first invoice summary, Share/ServiceNow quick links, CSV export &amp; 7-day verification alerts</sub>
       </td>
       <td width="50%" valign="top">
-        <a href="https://github.com/iulian880/sapilot">
-          <img src="https://raw.githubusercontent.com/iulian880/sapilot/main/docs/manual/img/16-diagnostic-rezultat.png" alt="Sapilot Diagnostics & Guided Theme Calibration" width="100%" />
+        <a href="./assets/sapilot/16-diagnostic-rezultat.png">
+          <img src="./assets/sapilot/16-diagnostic-rezultat.png" alt="Sapilot Diagnostics & Guided Theme Calibration" width="100%" />
         </a>
         <br />
         <sub><strong>Read-Only Diagnostics &amp; 1-Click Theme Calibration</strong> — Environment probes &amp; guided <code>Button(4001)</code> icon calibration</sub>
@@ -101,15 +101,15 @@ Full ground-up migration of the legacy Excel/VBA **Robot SAP** workbook into a *
     </tr>
     <tr>
       <td width="50%" valign="top">
-        <a href="https://github.com/iulian880/sapilot">
-          <img src="https://raw.githubusercontent.com/iulian880/sapilot/main/docs/manual/img/09-banda-detalii.png" alt="Sapilot Compact Side-by-Side Strip" width="100%" />
+        <a href="./assets/sapilot/09-banda-detalii.png">
+          <img src="./assets/sapilot/09-banda-detalii.png" alt="Sapilot Compact Side-by-Side Strip" width="100%" />
         </a>
         <br />
         <sub><strong>Adaptive Side-by-Side Strip (<code>XS</code>)</strong> — Zero-focus-theft compact HUD sitting beside SAP GUI</sub>
       </td>
       <td width="50%" valign="top">
-        <a href="https://github.com/iulian880/sapilot">
-          <img src="https://raw.githubusercontent.com/iulian880/sapilot/main/docs/manual/img/13-invatare.png" alt="Sapilot Workflow Recorder" width="100%" />
+        <a href="./assets/sapilot/13-invatare.png">
+          <img src="./assets/sapilot/13-invatare.png" alt="Sapilot Workflow Recorder" width="100%" />
         </a>
         <br />
         <sub><strong>Win32 Workflow Recorder &amp; Interpreter</strong> — Record new SAP flows, learn Excel templates &amp; export redacted traces</sub>
@@ -122,7 +122,7 @@ Full ground-up migration of the legacy Excel/VBA **Robot SAP** workbook into a *
   <summary><strong>Legacy Predecessor: <a href="https://github.com/iulian880/robot-sap">Robot SAP (Excel VBA · v4.12 — Discontinued)</a></strong> — Migrated to Sapilot</summary>
   <br />
   <p>
-    Before migrating to standalone WPF/.NET 10 as <a href="https://github.com/iulian880/sapilot"><strong>Sapilot</strong></a>, the engine was originally engineered inside Excel VBA + Win32 API + a pure-Python MS-OVBA/CFB zero-Excel compiler across 47 modules and 25 headless test suites. Development on the VBA edition has been terminated; the sanitized public archive lives at <a href="https://github.com/iulian880/robot-sap"><strong><code>iulian880/robot-sap</code></strong></a> and the full VBA case study is preserved in <a href="./ROBOT-SAP-SHOWCASE.md"><strong><code>ROBOT-SAP-SHOWCASE.md</code></strong></a>.
+    Before migrating to standalone WPF/.NET 10 as <strong>Sapilot</strong>, the engine was originally engineered inside Excel VBA + Win32 API + a pure-Python MS-OVBA/CFB zero-Excel compiler across 47 modules and 25 headless test suites. Development on the VBA edition has been terminated; the sanitized public archive lives at <a href="https://github.com/iulian880/robot-sap"><strong><code>iulian880/robot-sap</code></strong></a> and the full VBA case study is preserved in <a href="./ROBOT-SAP-SHOWCASE.md"><strong><code>ROBOT-SAP-SHOWCASE.md</code></strong></a>.
   </p>
   <table>
     <tr>
