@@ -169,6 +169,88 @@ Windows desktop execution engine (`PySide6 + qasync`, `Telethon`, `SQLite WAL`, 
 - **Idempotent commit-before-send execution:** every order leg commits to SQLite with a unique `TG<sig>L<leg>` tag before dispatch and reconciles positions, pending orders, and 7-day deal history before any bounded retry.
 - **Double `AccountGuard`**, monitor-only startup, 3-step typed confirmation for real accounts, OS Keyring secrets with automatic log redaction, and an offline `--sandbox` simulator.
 
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/iulian880/tgmt5">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iulian880/tgmt5/main/docs/screenshots/01-dashboard.png">
+          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/iulian880/tgmt5/main/docs/screenshots/light/01-dashboard.png">
+          <img alt="TGMT5 — Risk-Controlled Trading Dashboard" src="https://raw.githubusercontent.com/iulian880/tgmt5/main/docs/screenshots/01-dashboard.png" width="100%">
+        </picture>
+      </a>
+      <br />
+      <sub><strong>Trading Dashboard (Adaptive Dark/Light)</strong> — Live P&amp;L telemetry, account guard status &amp; emergency stop (<code>--sandbox</code>)</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/iulian880/tgmt5">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iulian880/tgmt5/main/docs/screenshots/02-signals.png">
+          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/iulian880/tgmt5/main/docs/screenshots/light/02-signals.png">
+          <img alt="TGMT5 — Live Signal Monitor & Manual Review Queue" src="https://raw.githubusercontent.com/iulian880/tgmt5/main/docs/screenshots/02-signals.png" width="100%">
+        </picture>
+      </a>
+      <br />
+      <sub><strong>Live Signal Monitor &amp; Review Queue</strong> — Deterministic parser timeline &amp; fail-closed manual review for ambiguous messages</sub>
+    </td>
+  </tr>
+</table>
+
+<details>
+  <summary><strong>View More TGMT5 Screens</strong> (Open Positions, 16-Rule Risk Console, Trade History Analytics &amp; Account Guard)</summary>
+  <br />
+  <table>
+    <tr>
+      <td width="50%" valign="top">
+        <a href="https://github.com/iulian880/tgmt5">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iulian880/tgmt5/main/docs/screenshots/03-positions.png">
+            <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/iulian880/tgmt5/main/docs/screenshots/light/03-positions.png">
+            <img alt="TGMT5 — Open Positions & Pending Orders" src="https://raw.githubusercontent.com/iulian880/tgmt5/main/docs/screenshots/03-positions.png" width="100%">
+          </picture>
+        </a>
+        <br />
+        <sub><strong>Open Positions &amp; Pending Orders</strong> — Real-time leg tracking, SL/TP protection &amp; idempotent reconciliation</sub>
+      </td>
+      <td width="50%" valign="top">
+        <a href="https://github.com/iulian880/tgmt5">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iulian880/tgmt5/main/docs/screenshots/04-risk.png">
+            <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/iulian880/tgmt5/main/docs/screenshots/light/04-risk.png">
+            <img alt="TGMT5 — Risk Console & Position Sizing Preview" src="https://raw.githubusercontent.com/iulian880/tgmt5/main/docs/screenshots/04-risk.png" width="100%">
+          </picture>
+        </a>
+        <br />
+        <sub><strong>16-Rule Risk Console &amp; Sizing Preview</strong> — Daily drawdown limits, streak breakers &amp; broker-driven lot calculation</sub>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" valign="top">
+        <a href="https://github.com/iulian880/tgmt5">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iulian880/tgmt5/main/docs/screenshots/06-history.png">
+            <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/iulian880/tgmt5/main/docs/screenshots/light/06-history.png">
+            <img alt="TGMT5 — Trade History & Performance Analytics" src="https://raw.githubusercontent.com/iulian880/tgmt5/main/docs/screenshots/06-history.png" width="100%">
+          </picture>
+        </a>
+        <br />
+        <sub><strong>Trade History &amp; Performance Analytics</strong> — Win rate, expectancy &amp; per-source execution metrics</sub>
+      </td>
+      <td width="50%" valign="top">
+        <a href="https://github.com/iulian880/tgmt5">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iulian880/tgmt5/main/docs/screenshots/08-connection.png">
+            <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/iulian880/tgmt5/main/docs/screenshots/light/08-connection.png">
+            <img alt="TGMT5 — Connection, Account Guard & Execution Modes" src="https://raw.githubusercontent.com/iulian880/tgmt5/main/docs/screenshots/08-connection.png" width="100%">
+          </picture>
+        </a>
+        <br />
+        <sub><strong>Connection &amp; Double AccountGuard</strong> — Monitor-only default &amp; 3-step typed confirmation for live accounts</sub>
+      </td>
+    </tr>
+  </table>
+</details>
+
 ---
 
 ### [`finance-os`](https://github.com/iulian880/finance-os) — Local-First Finance Operations Workspace
@@ -181,6 +263,64 @@ Single-file portable Windows desktop workspace (`WPF`, `CommunityToolkit.Mvvm`, 
 - **Transactional 50-action Undo** across multi-entity batches, statement-by-statement checksummed SQL migrations, integrity checks on startup, and automated daily/pre-migration backup recovery.
 - **Deterministic reminder scheduling** via `TimeProvider` / `FakeTimeProvider` (reconciling Windows scheduled toasts fired while closed), diacritic-insensitive FTS5 command palette, computed Romanian Orthodox Easter holidays, and live zero-restart **EN/RO** localization.
 
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/iulian880/finance-os">
+        <img alt="Finance OS — Overview Dashboard (Light Theme)" src="https://raw.githubusercontent.com/iulian880/finance-os/main/docs/screenshots/overview-light.png" width="100%">
+      </a>
+      <br />
+      <sub><strong>Overview Workspace (Light Theme)</strong> — Daily counters, top 3 priorities &amp; timeline (<code>--seed</code>)</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/iulian880/finance-os">
+        <img alt="Finance OS — Tasks & Details Panel (Dark Theme)" src="https://raw.githubusercontent.com/iulian880/finance-os/main/docs/screenshots/tasks-details-dark.png" width="100%">
+      </a>
+      <br />
+      <sub><strong>Tasks &amp; Inline Details Panel (Dark Theme)</strong> — Smart views, quick add, reminders &amp; 50-action transactional Undo</sub>
+    </td>
+  </tr>
+</table>
+
+<details>
+  <summary><strong>View More Finance OS Screens</strong> (Calendar with RO Holidays, Romanian Dark UI, My Day &amp; Settings)</summary>
+  <br />
+  <table>
+    <tr>
+      <td width="50%" valign="top">
+        <a href="https://github.com/iulian880/finance-os">
+          <img alt="Finance OS — Month Calendar with Romanian Public Holidays" src="https://raw.githubusercontent.com/iulian880/finance-os/main/docs/screenshots/calendar-light.png" width="100%">
+        </a>
+        <br />
+        <sub><strong>Month Calendar &amp; Holiday Engine</strong> — Due dates, weekends &amp; computed Romanian Orthodox Easter public holidays</sub>
+      </td>
+      <td width="50%" valign="top">
+        <a href="https://github.com/iulian880/finance-os">
+          <img alt="Finance OS — Romanian Interface (Dark Theme)" src="https://raw.githubusercontent.com/iulian880/finance-os/main/docs/screenshots/overview-ro-dark.png" width="100%">
+        </a>
+        <br />
+        <sub><strong>Zero-Restart Bilingual UI (Română · Dark)</strong> — Live EN/RO switching with diacritic-insensitive SQLite FTS5 search</sub>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" valign="top">
+        <a href="https://github.com/iulian880/finance-os">
+          <img alt="Finance OS — My Day Focus View" src="https://raw.githubusercontent.com/iulian880/finance-os/main/docs/screenshots/my-day-light.png" width="100%">
+        </a>
+        <br />
+        <sub><strong>My Day Focus Queue</strong> — Overdue, today &amp; tomorrow triage with inline inspector</sub>
+      </td>
+      <td width="50%" valign="top">
+        <a href="https://github.com/iulian880/finance-os">
+          <img alt="Finance OS — Settings, Themes & Accents" src="https://raw.githubusercontent.com/iulian880/finance-os/main/docs/screenshots/settings-dark.png" width="100%">
+        </a>
+        <br />
+        <sub><strong>Settings &amp; Custom Design System</strong> — Simple/Advanced mode, theme &amp; accent colors, language &amp; backup controls</sub>
+      </td>
+    </tr>
+  </table>
+</details>
+
 ---
 
 ### [`noti-relay`](https://github.com/iulian880/noti-relay) — Zero-Dependency Windows Desktop Notification Relay
@@ -192,35 +332,6 @@ Single-file portable Windows desktop workspace (`WPF`, `CommunityToolkit.Mvvm`, 
 Portable Windows tray utility (**zero runtime NuGet dependencies**, signed sparse-MSIX / single `.exe`, no admin rights) forwarding Microsoft Teams messages, Outlook desktop toasts (`UserNotificationListener` WinRT), classic Outlook calendar updates & reminders (leak-free late-bound COM), and laptop low-battery warnings over HTTPS via `ntfy`:
 - **Windows DPAPI (`CurrentUser`) encryption** with `ZeroMemory` buffer wiping for per-category ntfy topics and the atomic `.tmp`-swapped durable delivery queue.
 - **Resilient delivery & operator controls:** exponential outage backoff, strict FIFO HTTP 429 pacing, launch backlog confirmation gate, instant kill-switch, privacy-first redacting logs, and a read-only 4-step network probe.
-
-### Desktop UI Preview (Adaptive Dark / Light)
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/iulian880/tgmt5">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iulian880/tgmt5/main/docs/screenshots/01-dashboard.png">
-          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/iulian880/tgmt5/main/docs/screenshots/light/01-dashboard.png">
-          <img alt="TGMT5 — Risk-Controlled Trading Dashboard" src="https://raw.githubusercontent.com/iulian880/tgmt5/main/docs/screenshots/01-dashboard.png" width="100%">
-        </picture>
-      </a>
-      <br />
-      <sub><strong>TGMT5</strong> — PySide6 trading risk console, live P&amp;L telemetry &amp; emergency controls (<code>--sandbox</code>)</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/iulian880/finance-os">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iulian880/finance-os/main/docs/screenshots/tasks-details-dark.png">
-          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/iulian880/finance-os/main/docs/screenshots/overview-light.png">
-          <img alt="Finance OS — Desktop Workspace for Finance Operations" src="https://raw.githubusercontent.com/iulian880/finance-os/main/docs/screenshots/tasks-details-dark.png" width="100%">
-        </picture>
-      </a>
-      <br />
-      <sub><strong>Finance OS</strong> — .NET 10 WPF custom design system, SQLite FTS5 &amp; bilingual EN/RO UX (<code>--seed</code>)</sub>
-    </td>
-  </tr>
-</table>
 
 <details>
   <summary><strong>View NotiRelay Windows Desktop UI</strong> (<code>noti-relay</code>)</summary>
