@@ -33,18 +33,19 @@
 
 ## Recruiter Snapshot — At a Glance
 
-**Software Engineer** with a **B.Sc. in Applied Computer Science** and **5+ years of Fortune Global 500 financial accounting experience** — combining rare business-domain fluency with end-to-end engineering ownership across **C# / .NET 10**, **Python**, and **React / TypeScript**.
+**Software Engineer (AI-Native Workflow)** with a **B.Sc. in Applied Computer Science** and **5+ years of Fortune Global 500 financial accounting experience** — combining business-domain fluency with spec-driven architecture and end-to-end delivery across **C# / .NET 10**, **Python**, and **React / TypeScript**.
 
+- **AI-Native, Spec-Driven Workflow:** I own the problem framing, system architecture, business/risk rules, failure-mode design, and verification strategy, while orchestrating AI coding agents (Claude Code) to ship rapidly across multiple ecosystems without sacrificing reliability.
 - **Proven Business Impact:** Built and shipped internal SAP & finance automation tools (**Sapilot** + companion reconciliation utilities) that **reclaimed 1,000+ hours/year** in live corporate operations — without admin rights, external RPA licenses, or SAP Scripting.
-- **Production Engineering Rigor:** Every system is backed by clean architecture, crash-safe persistence (`SQLite WAL`), CI pipelines, and **2,451+ automated tests** (`1,486` Sapilot · `530` Finance OS · `299` TGMT5 · `136` NotiRelay).
-- **Target Full-Time Roles:** Software Engineer (`.NET / C#`, `Python`, `Desktop / Backend`, `Enterprise Automation`, `Full-Stack`) · **EU Citizen** · **English (C1)**, **Romanian (Native)**, **German (B1)** · **Remote (EU)** or **Timișoara (Hybrid / On-site)**.
+- **Production Engineering Rigor:** Every system is backed by clean architecture, crash-safe persistence (`SQLite WAL`), CI pipelines, and **2,451+ automated tests** (`1,486` private in Sapilot · `965` public across Finance OS, TGMT5 & NotiRelay).
+- **Target Full-Time Roles:** Software Engineer (`.NET / C#`, `Python`, `Enterprise Automation`, `Product / Full-Stack`, `AI-Native Engineering`) · **EU Citizen** · **English (C1)**, **Romanian (Native)**, **German (B1)** · **Remote (EU)** or **Timișoara (Hybrid / On-site)**.
 
 | Project | What It Solves (Plain English) | Core Stack | Verification / Access |
 | :--- | :--- | :--- | :--- |
-| **[`Sapilot`](#sapilot-v241--standalone-windows-sap-gui-servicenow--billing-automation-engine)** | Automates SAP billing, ServiceNow tickets, Outlook PDFs & Share archiving on locked-down corporate PCs (**1,000+ hrs/yr saved**) | `C#` · `.NET 10 WPF` · `Win32` · `Edge CDP` · `SQLite` | Private Enterprise · **1,486 tests** · [Screens ↓](#sapilot-v241--standalone-windows-sap-gui-servicenow--billing-automation-engine) |
-| **[`finance-os`](https://github.com/iulian880/finance-os)** | Portable local-first desktop workspace for finance tasks, reminders, RO public holidays & 50-step transactional Undo | `C#` · `.NET 10 WPF` · `Dapper` · `SQLite FTS5` | Public Code · **530 tests** · [Repo ↗](https://github.com/iulian880/finance-os) |
-| **[`tgmt5`](https://github.com/iulian880/tgmt5)** | Fail-closed desktop execution & 16-rule risk engine turning Telegram trading signals into idempotent MetaTrader 5 orders | `Python 3.12` · `PySide6` · `Telethon` · `SQLite WAL` | Public Code · **299 tests** · [Repo ↗](https://github.com/iulian880/tgmt5) |
-| **[`noti-relay`](https://github.com/iulian880/noti-relay)** | Zero-dependency encrypted Windows tray utility forwarding Teams, Outlook, calendar & battery alerts to mobile via HTTPS | `C#` · `.NET 10 WPF` · `WinRT` · `COM` · `DPAPI` | Public Code · **136 tests** · [Repo ↗](https://github.com/iulian880/noti-relay) |
+| **[`Sapilot`](#sapilot-v241--standalone-windows-sap-gui-servicenow--billing-automation-engine)** | Automates SAP billing, ServiceNow tickets, Outlook PDFs & Share archiving on locked-down corporate PCs (**1,000+ hrs/yr saved**) | `C#` · `.NET 10 WPF` · `SQLite` · `Edge CDP` | Private Enterprise · **1,486 tests** · [Screens ↓](#sapilot-v241--standalone-windows-sap-gui-servicenow--billing-automation-engine) |
+| **[`finance-os`](https://github.com/iulian880/finance-os)** | Portable local-first desktop workspace for finance tasks, reminders, RO public holidays & 50-step transactional Undo | `C#` · `.NET 10 WPF` · `SQLite` | Public Code · **530 tests** · [Repo ↗](https://github.com/iulian880/finance-os) |
+| **[`tgmt5`](https://github.com/iulian880/tgmt5)** | Fail-closed desktop execution & 16-rule risk engine turning Telegram trading signals into idempotent MetaTrader 5 orders | `Python 3.12` · `PySide6` · `SQLite WAL` | Public Code · **299 tests** · [Repo ↗](https://github.com/iulian880/tgmt5) |
+| **[`noti-relay`](https://github.com/iulian880/noti-relay)** | Zero-dependency encrypted Windows tray utility forwarding Teams, Outlook, calendar & battery alerts to mobile via HTTPS | `C#` · `.NET 10 WPF` · `Windows Tray` · `HTTPS` | Public Code · **136 tests** · [Repo ↗](https://github.com/iulian880/noti-relay) |
 | **[`food-heals`](https://github.com/iulian880/food-heals)** | Bilingual (`EN`/`RO`) organic culinary storefront with dietary filters, live macro ledger, 5-zone dispatch & **Lighthouse 100** | `React 19` · `TypeScript` · `Tailwind v4` · `GSAP` | **[Live Demo ↗](https://iulian880.github.io/food-heals/)** · [Repo ↗](https://github.com/iulian880/food-heals) |
 | **[`monster-slayer`](https://github.com/iulian880/monster-slayer)** | 60fps HTML5 Canvas tactical reflex browser game with procedural Web Audio synthesis & deterministic daily runs | `React` · `TypeScript` · `HTML5 Canvas` · `Web Audio` | **[Play Live ↗](https://iulian880.github.io/monster-slayer/)** · [Repo ↗](https://github.com/iulian880/monster-slayer) |
 
@@ -69,12 +70,12 @@
 
 > **Business value:** Turns repetitive multi-system Order-to-Cash billing (ServiceNow → Excel → SAP GUI → Outlook → PDF binder → Share archive) into a guided, crash-safe workflow that saves **1,000+ team hours per year** with zero RPA licensing cost.
 
-Full ground-up migration of the legacy Excel/VBA **Robot SAP** workbook into a **15-project `.NET 10` / WPF** standalone Windows application — built for locked-down corporate workstations where **SAP GUI Scripting is disabled**, **WebDriver/Python/admin rights are unavailable**, and **credentials cannot be stored in files**:
+Full ground-up migration of the legacy Excel/VBA **Robot SAP** workbook into a **15-project `.NET 10` / WPF** standalone Windows application — built for locked-down corporate workstations where **SAP GUI Scripting is disabled**, **admin rights and RPA licenses are unavailable**, and **credentials cannot be stored in files**:
 
-- **Native Win32 SAP Engine & Battery-Aware Pacing:** Session-pinned `SAP_FRONTEND_SESSION` automation (`WM_GETTEXT` multi-part status bar, `Button(4001)` SHA-256 + HSV icon classifier with **1-click guided theme calibration** for Dark/Quartz/Belize, layout-safe paced `SendInput`, `GetSystemPowerStatus` auto-prudent battery mode, `Rapid` / `Echilibrat` / `Prudent` speed presets, and zero focus theft).
-- **Direct WebSocket Edge CDP ServiceNow & Pre-flight Preview:** Zero-driver CDP integration over the operator's authenticated Edge session (with background anti-throttling & WebSocket timeout self-recovery), **1–2 s read-only Pre-flight Form Preview** (template, Net/VAT/Gross/Currency/VAT Code/PO, Share folder preview & missing fields before touching SAP), live visual batch queue (`✓`, `⏳`, `⚠`, `⏭`) with rolling **ETA** & 1-click skip, Shadow DOM approvals, and `Propose Solution`.
-- **Pure `.NET 10` Document, PDF, OCR & Share Pipeline:** `ClosedXML`/`ExcelDataReader` form recognition across 4 shipped ERP flows (298 steps, 12 templates), single-instance batched Excel COM rendering with primary attachment **fit-to-page**, `PDFsharp`/`PdfPig` layout-aware binder assembly & verification, `Tesseract` OCR, adaptive Classic Outlook mail watcher, and automatic Share archiving with 1-click Explorer/ServiceNow links + daily throughput & CSV export in `Rezultate`.
-- **Lossless SQLite WAL Recovery, SENTRY & Rich Black Box Diagnostics:** Strict `TEST`/`REAL` confirmation cards, `Pause`/hot-corner kill switch, autonomous idle-triggered **SENTRY** monitor, event-driven Win32 workflow recorder with floating HUD, and 8-report **Black Box** bundles (`timings.txt`, `outlook.txt`, `servicenow.txt`, `campuri_extrase.txt`, `binder_plan.txt`, `config_timpi.txt`, `ferestre_win32.txt` + screenshots) on every stop.
+- **Focus-Safe SAP Automation & Adaptive Pacing:** Session-pinned SAP GUI control with status-bar verification, **1-click guided theme calibration** (Dark / Quartz / Belize), selectable speed profiles with automatic battery-aware throttling, and zero focus theft while operators work alongside it.
+- **Authenticated ServiceNow Integration & Pre-Flight Preview:** Direct browser session integration over the operator's existing corporate SSO session (no external browser drivers or stored passwords), **1–2 s read-only Pre-Flight Form Preview** (verifying template, Net/VAT/Gross, Currency, PO, target Share folder & missing fields before touching SAP), live visual batch queue (`✓`, `⏳`, `⚠`, `⏭`) with rolling **ETA**, and automated approvals/resolution.
+- **End-to-End Document, PDF, OCR & Share Pipeline:** Automated form recognition across 4 shipped ERP flows (298 steps, 12 templates), Excel-to-PDF rendering with fit-to-page layout, multi-document PDF binder assembly with OCR verification, adaptive Outlook mail capture, automatic Share archiving, and daily throughput reporting with CSV export.
+- **Crash-Safe Recovery, Idle Monitoring & Diagnostic Bundles:** Strict `TEST`/`REAL` confirmation gates before any live write, pause & hot-corner kill switch, autonomous idle-triggered **SENTRY** monitor, workflow recorder for new SAP flows, SQLite WAL crash-safe checkpoints, and complete redacted **Black Box** diagnostic bundles (timings, extracted fields, binder plan & screenshots) captured on every stop.
 
 <p align="center">
   <a href="./assets/sapilot/sapilot-banner.png">
@@ -118,7 +119,7 @@ Full ground-up migration of the legacy Excel/VBA **Robot SAP** workbook into a *
           <img src="./assets/sapilot/16-diagnostic-rezultat.png" alt="Sapilot Diagnostics & Guided Theme Calibration" width="100%" />
         </a>
         <br />
-        <sub><strong>Read-Only Diagnostics &amp; 1-Click Theme Calibration</strong> — Environment probes &amp; guided <code>Button(4001)</code> icon calibration</sub>
+        <sub><strong>Read-Only Diagnostics &amp; 1-Click Theme Calibration</strong> — Environment probes &amp; guided SAP status-icon calibration</sub>
       </td>
     </tr>
     <tr>
@@ -357,9 +358,9 @@ Single-file portable Windows desktop workspace (`WPF`, `CommunityToolkit.Mvvm`, 
 
 > **Business value:** Keeps remote and hybrid professionals responsive to critical Teams, Outlook, and meeting alerts away from their desk without installing bloated cloud agents or exposing secrets.
 
-Portable Windows tray utility (**zero runtime NuGet dependencies**, signed sparse-MSIX / single `.exe`, no admin rights) forwarding Microsoft Teams messages, Outlook desktop toasts (`UserNotificationListener` WinRT), classic Outlook calendar updates & reminders (leak-free late-bound COM), and laptop low-battery warnings over HTTPS via `ntfy`:
-- **Windows DPAPI (`CurrentUser`) encryption** with `ZeroMemory` buffer wiping for per-category ntfy topics and the atomic `.tmp`-swapped durable delivery queue.
-- **Resilient delivery & operator controls:** exponential outage backoff, strict FIFO HTTP 429 pacing, launch backlog confirmation gate, instant kill-switch, privacy-first redacting logs, and a read-only 4-step network probe.
+Portable Windows tray utility (**zero runtime NuGet dependencies**, signed sparse-MSIX / single `.exe`, no admin rights) forwarding Microsoft Teams messages, Outlook desktop notifications, classic Outlook calendar updates & reminders, and laptop low-battery warnings over HTTPS via `ntfy`:
+- **Local user-level encryption & crash-safe queue:** Windows DPAPI encryption for per-category ntfy topics and an atomic, durable local delivery queue.
+- **Resilient delivery & operator controls:** exponential outage backoff, strict FIFO HTTP 429 rate-limit pacing, launch backlog confirmation gate, instant kill-switch, privacy-first redacting logs, and a read-only network diagnostics probe.
 
 <details>
   <summary><strong>View NotiRelay Windows Desktop UI</strong> (<code>noti-relay</code>)</summary>
@@ -394,10 +395,11 @@ Play-First tactical reflex monster-slaying game and interactive studio monograph
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-iulian880.github.io%2Ffood--heals-22593B)](https://iulian880.github.io/food-heals/)
 ![React 19 + TypeScript 5.8](https://img.shields.io/badge/Stack-React%2019%20%2B%20TypeScript%205.8%20%2B%20Vite%206-3178C6?logo=typescript&logoColor=white)
 ![Tailwind v4 + GSAP](https://img.shields.io/badge/UI-Tailwind%20v4%20%2B%20GSAP%20%2B%20EN%2FRO-0D9488)
+![Lighthouse 100](https://img.shields.io/badge/Lighthouse-A11y%20100%20%7C%20Best%20100%20%7C%20SEO%20100-238636)
 
 Editorial bilingual (**English / Romanian**) storefront and interactive ordering platform for organic chef-crafted meals across the Timișoara metropolitan area (**[View Live ↗](https://iulian880.github.io/food-heals/)**):
-- **Co-Equal Bilingual Parity (`EN` / `RO`) & *Saffron & Fig Lacquer* Design System:** Instant zero-reload language and currency (`EUR` / `lei`) switching with full Romanian diacritics, self-hosted variable typography (`STIX Two Text`, `Onest`, `JetBrains Mono`), and WCAG AA accessible contrast.
-- **Interactive Harvest Menu, 5-Zone Sync & Kitchen Bag:** Dietary goal filtering (`Anti-Inflammatory`, `High Protein`, `Gut Reset`, `Plant-Based`), tabular macro ledgers, Culinary Specimen Modal with Banat farm provenance, synchronized 5-zone dispatch board (*Timișoara, Giroc, Dumbrăvița, Moșnița, Ghiroda*), and persistent slide-over order bag.
+- **Co-Equal Bilingual Parity (`EN` / `RO`) & *Midnight Olive & Warm Paper* Editorial System:** Instant zero-reload language and currency (`EUR` / `lei`) switching with full Romanian diacritics, self-hosted typography (`STIX Two Text`, `Onest`, `JetBrains Mono`), zero external font or image requests, and **Lighthouse 100/100/100** scores (Accessibility, Best Practices, SEO) across desktop and mobile.
+- **Interactive Harvest Menu, 5-Zone Sync & Automated QA:** Dietary filtering (*Plant-led*, *Protein-rich*, *Light & fresh*), Dish Detail Modal with tabular macros & farm provenance, synchronized 5-zone dispatch board (*Timișoara, Giroc, Dumbrăvița, Moșnița, Ghiroda*), persistent slide-over Bag Drawer with keyboard focus-trap accessibility, and a scripted browser verification harness (`320px`–`1440px`).
 
 <table>
   <tr>
@@ -422,10 +424,11 @@ Editorial bilingual (**English / Romanian**) storefront and interactive ordering
 
 ## How I Engineer Software
 
+- **AI-native, spec-driven delivery:** I combine a B.Sc. in Applied Computer Science and 5+ years of enterprise finance operations with AI coding agents (Claude Code) to ship rapidly across .NET, Python, and React/TypeScript — keeping direct human ownership over problem framing, architecture, business/risk rules, failure handling, and verification.
 - **Fail-closed by default:** Ambiguous trading signals escalate to manual review instead of guessing (`tgmt5`); unexpected SAP dialogs and unverified status icons halt fail-closed and offer safe step resume (`Sapilot`); missed notifications wait for explicit confirmation (`noti-relay`).
-- **Idempotency & crash recovery first:** Every order commits to SQLite WAL before broker dispatch (`tgmt5`); SAP/ServiceNow runs persist granular closure checkpoints in SQLite WAL and verify PDF attachments byte-for-byte (`Sapilot`); persistent queues swap via `.tmp` files (`noti-relay`); SQL migrations enforce checksums inside per-migration transactions (`finance-os`).
-- **Deterministic core, thin imperative shell:** Business logic, risk rules, parsers, layout solvers, and scheduling math stay decoupled from UI, OS APIs, and network I/O so they run in fast headless suites (**2,451+ automated public tests** (`1,486` Sapilot · `530` Finance OS · `299` TGMT5 · `136` NotiRelay)).
-- **Engineered for real-world constraints:** Zero-install `.xlsm` engines and single portable executables, minimal or zero runtime dependencies, per-user storage without administrator rights, OS Keyring / DPAPI secret hygiene, and automatic secret redaction in logs.
+- **Idempotency & crash recovery first:** Every order commits to SQLite WAL before broker dispatch (`tgmt5`); SAP/ServiceNow runs persist granular closure checkpoints in SQLite WAL and verify PDF attachments byte-for-byte (`Sapilot`); persistent queues swap atomically (`noti-relay`); SQL migrations enforce checksums inside per-migration transactions (`finance-os`).
+- **Deterministic core, automated verification:** Business logic, risk rules, parsers, and scheduling stay decoupled from UI and external I/O so they run in fast automated suites (**2,451+ automated tests** — `1,486` private enterprise in Sapilot + `965` public across Finance OS, TGMT5 & NotiRelay, plus Lighthouse 100 browser checks on `food-heals`).
+- **Engineered for real-world constraints:** Single portable executables, minimal or zero runtime dependencies, per-user storage without administrator rights, OS-level secret hygiene, and automatic secret redaction in logs.
 
 ---
 
@@ -433,12 +436,12 @@ Editorial bilingual (**English / Romanian**) storefront and interactive ordering
 
 | Domain | Technologies & Craft |
 |---|---|
-| **Languages** | Python (3.12+), C# (.NET 10), TypeScript (5.8), JavaScript / Node.js 22 (ESM), SQL, VBA |
-| **Desktop & Systems** | PySide6 / Qt (`qasync`), WPF (MVVM, custom design systems), Win32 API (`user32`, `gdi32`), WinRT, Late-Bound COM, DPAPI |
-| **Web & Interactive UI** | React 19, Vite 6, Tailwind CSS v4, HTML5 Canvas, Web Audio API, GSAP + ScrollTrigger, WCAG AA accessibility |
-| **Data & Persistence** | SQLite (WAL, FTS5, `STRICT`, transactional migrations), Dapper, SQLAlchemy, Alembic |
-| **Enterprise Automation** | SAP GUI (Win32), ServiceNow (Edge CDP + Shadow DOM), PDF/OCR pipelines (`PDFsharp`, `PdfPig`, `Tesseract`), Classic Outlook COM, pure-Python MS-OVBA/CFB compiler |
-| **Testing & Delivery** | `xUnit v3`, `pytest`, Architecture Tests, `jsdom`, LibreOffice headless Basic + custom `vbalint`, GitHub Actions CI |
+| **AI-Native Workflow** | Agentic & AI-assisted engineering (Claude Code, LLM workflows), spec-driven design, failure-mode modeling, automated QA |
+| **Stacks (AI-Assisted Delivery)** | C# (.NET 10), Python (3.12+), TypeScript, JavaScript, SQL, VBA |
+| **Desktop & Web UI** | WPF (MVVM), PySide6 / Qt, React 19, Vite, Tailwind CSS v4, HTML5 Canvas, GSAP, WCAG AA accessibility |
+| **Data & Persistence** | SQLite (WAL, full-text search, transactional migrations), SQLAlchemy, Alembic |
+| **Enterprise Automation** | SAP GUI & ServiceNow automation (Edge CDP), PDF/OCR pipelines, Classic Outlook automation, Excel/VBA build & reconciliation pipelines |
+| **Testing & Delivery** | `xUnit v3`, `pytest`, Architecture Tests, Lighthouse & browser QA harnesses, GitHub Actions CI/CD |
 | **Domain Depth** | Finance & accounting operations, Order-to-Cash (O2C), reconciliation & controls, trading risk management, bilingual EN/RO UX |
 
 ---
