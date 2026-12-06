@@ -11,7 +11,7 @@
   &nbsp;·&nbsp;
   <a href="#enterprise-automation-1000-hours-saved-annually">Enterprise (Sapilot)</a>
   &nbsp;·&nbsp;
-  <a href="#fintech-desktop--ai-systems">Fintech, Desktop &amp; AI</a>
+  <a href="#fintech--desktop-systems">Fintech &amp; Desktop</a>
   &nbsp;·&nbsp;
   <a href="#interactive-web--frontend-engineering">Interactive Web</a>
   &nbsp;·&nbsp;
@@ -26,7 +26,7 @@
 
 My transition started from a real operational pain point: while owning day-to-day accounting workflows where accuracy and audit controls are non-negotiable, I began engineering internal automation tools (**`Sapilot`** — evolved from the legacy `Robot SAP` VBA engine into a standalone `.NET 10` WPF platform — alongside invoice journals and reconciliation utilities) that **reclaimed 1,000+ hours annually** across the team.
 
-From there, I went all-in on software engineering — designing and shipping standalone **fintech execution engines, local-first desktop systems, deterministic AI agent tooling, and interactive web applications** across **Python**, **C# / .NET 10**, **Node.js 22**, and **React / TypeScript**, backed by **2,627+ automated tests**.
+From there, I went all-in on software engineering — designing and shipping standalone **fintech execution engines, local-first desktop systems, and interactive web applications** across **C# / .NET 10**, **Python**, and **React / TypeScript**, backed by **2,451+ automated tests**.
 
 ---
 
@@ -153,9 +153,9 @@ Alongside **Sapilot** (and its VBA predecessor **Robot SAP**), I engineered a su
 
 ---
 
-## Fintech, Desktop & AI Systems
+## Fintech & Desktop Systems
 
-Four standalone public systems engineered end-to-end with **1,141 automated tests**, clean architecture, CI pipelines, and fail-closed safety controls.
+Three standalone public systems engineered end-to-end with **965 automated tests**, clean architecture, CI pipelines, and fail-closed safety controls.
 
 ### [`tgmt5`](https://github.com/iulian880/tgmt5) — Risk-Controlled Telegram → MetaTrader 5 Copy-Trading Engine
 [![Tests](https://github.com/iulian880/tgmt5/actions/workflows/tests.yml/badge.svg)](https://github.com/iulian880/tgmt5/actions/workflows/tests.yml)
@@ -168,19 +168,6 @@ Windows desktop execution engine (`PySide6 + qasync`, `Telethon`, `SQLite WAL`, 
 - **16-rule persisted Risk Engine** (daily loss & drawdown lockouts, streak circuit breaker, correlated exposure, margin, spread, UTC sessions) + broker-driven `order_calc_profit()` sizing across 6 modes.
 - **Idempotent commit-before-send execution:** every order leg commits to SQLite with a unique `TG<sig>L<leg>` tag before dispatch and reconciles positions, pending orders, and 7-day deal history before any bounded retry.
 - **Double `AccountGuard`**, monitor-only startup, 3-step typed confirmation for real accounts, OS Keyring secrets with automatic log redaction, and an offline `--sandbox` simulator.
-
----
-
-### [`ultimate-claude`](https://github.com/iulian880/ultimate-claude) — Deterministic Governance & Evaluation Marketplace for Claude Code
-[![Verify marketplace](https://github.com/iulian880/ultimate-claude/actions/workflows/verify.yml/badge.svg)](https://github.com/iulian880/ultimate-claude/actions/workflows/verify.yml)
-![Node.js 22](https://img.shields.io/badge/Node.js-22%20ESM-339933?logo=node.js&logoColor=white)
-![Zero Dependencies](https://img.shields.io/badge/npm%20dependencies-0-0D9488)
-![Tests: 176](https://img.shields.io/badge/tests-176%20passing-238636)
-
-Cross-platform AI agent governance framework (**zero npm dependencies**, verified across Linux, macOS, and Windows CI) that turns best-effort prompting into auditable engineering workflows:
-- **Fail-closed `PreToolUse` safety hooks** parsing chained Bash & PowerShell commands, pipes, quotes, aliases, and destructive `git` actions — plus `.xlsm` workbook backup enforcement (`uc-excel`).
-- **Cryptographic v2 release gates:** computes content-based Git tree fingerprints via scratch `GIT_OBJECT_DIRECTORY` (never mutating `.git/index` or leaving objects behind) binding spec criteria, before/after code state, and OS platform.
-- **Hard-verdict conformance review** (`BLOCK` on unresolved material conditions) and an **offline `stream-json` trace grader** (18 routing scenarios, SHA-256 bound reviews, paired A/B capability tests).
 
 ---
 
@@ -296,9 +283,9 @@ Editorial bilingual (**English / Romanian**) storefront and interactive ordering
 
 ## How I Engineer Software
 
-- **Fail-closed by default:** Ambiguous trading signals escalate to manual review instead of guessing (`tgmt5`); destructive shell chains and unbacked `.xlsm` writes hard-block at the tool boundary (`ultimate-claude`); unexpected SAP dialogs and unverified status icons halt fail-closed and offer safe step resume (`Sapilot`); missed notifications wait for explicit confirmation (`noti-relay`).
+- **Fail-closed by default:** Ambiguous trading signals escalate to manual review instead of guessing (`tgmt5`); unexpected SAP dialogs and unverified status icons halt fail-closed and offer safe step resume (`Sapilot`); missed notifications wait for explicit confirmation (`noti-relay`).
 - **Idempotency & crash recovery first:** Every order commits to SQLite WAL before broker dispatch (`tgmt5`); SAP/ServiceNow runs persist granular closure checkpoints in SQLite WAL and verify PDF attachments byte-for-byte (`Sapilot`); persistent queues swap via `.tmp` files (`noti-relay`); SQL migrations enforce checksums inside per-migration transactions (`finance-os`).
-- **Deterministic core, thin imperative shell:** Business logic, risk rules, parsers, layout solvers, and scheduling math stay decoupled from UI, OS APIs, and network I/O so they run in fast headless suites (**2,627+ automated public tests** (`1,486` Sapilot · `530` Finance OS · `299` TGMT5 · `176` ultimate-claude · `136` NotiRelay)).
+- **Deterministic core, thin imperative shell:** Business logic, risk rules, parsers, layout solvers, and scheduling math stay decoupled from UI, OS APIs, and network I/O so they run in fast headless suites (**2,451+ automated public tests** (`1,486` Sapilot · `530` Finance OS · `299` TGMT5 · `136` NotiRelay)).
 - **Engineered for real-world constraints:** Zero-install `.xlsm` engines and single portable executables, minimal or zero runtime dependencies, per-user storage without administrator rights, OS Keyring / DPAPI secret hygiene, and automatic secret redaction in logs.
 
 ---
@@ -311,8 +298,8 @@ Editorial bilingual (**English / Romanian**) storefront and interactive ordering
 | **Desktop & Systems** | PySide6 / Qt (`qasync`), WPF (MVVM, custom design systems), Win32 API (`user32`, `gdi32`), WinRT, Late-Bound COM, DPAPI |
 | **Web & Interactive UI** | React 19, Vite 6, Tailwind CSS v4, HTML5 Canvas, Web Audio API, GSAP + ScrollTrigger, WCAG AA accessibility |
 | **Data & Persistence** | SQLite (WAL, FTS5, `STRICT`, transactional migrations), Dapper, SQLAlchemy, Alembic |
-| **AI & Enterprise Automation** | Claude Code plugins & fail-closed hooks, offline trace evals, SAP GUI / ServiceNow (Edge CDP + Shadow DOM) / PDF pipelines, pure-Python MS-OVBA/CFB compiler |
-| **Testing & Delivery** | `pytest`, `xUnit v3`, `node:test`, Architecture Tests, `jsdom`, LibreOffice headless Basic + custom `vbalint`, GitHub Actions CI |
+| **Enterprise Automation** | SAP GUI (Win32), ServiceNow (Edge CDP + Shadow DOM), PDF/OCR pipelines (`PDFsharp`, `PdfPig`, `Tesseract`), Classic Outlook COM, pure-Python MS-OVBA/CFB compiler |
+| **Testing & Delivery** | `xUnit v3`, `pytest`, Architecture Tests, `jsdom`, LibreOffice headless Basic + custom `vbalint`, GitHub Actions CI |
 | **Domain Depth** | Finance & accounting operations, Order-to-Cash (O2C), reconciliation & controls, trading risk management, bilingual EN/RO UX |
 
 ---
