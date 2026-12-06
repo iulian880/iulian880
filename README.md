@@ -9,7 +9,7 @@
 <p align="center">
   <a href="mailto:petcuiulian@icloud.com"><strong>petcuiulian@icloud.com</strong></a>
   &nbsp;·&nbsp;
-  <a href="#enterprise-automation-1000-hours-saved-annually">Enterprise (Robot SAP)</a>
+  <a href="#enterprise-automation-1000-hours-saved-annually">Enterprise (Sapilot)</a>
   &nbsp;·&nbsp;
   <a href="#fintech-desktop--ai-systems">Fintech, Desktop &amp; AI</a>
   &nbsp;·&nbsp;
@@ -24,9 +24,9 @@
 
 **Applied Computer Science graduate** transitioning full-time into **Software Engineering** after **5+ years as a Financial Accountant** in Fortune Global 500 enterprise operations — currently building software independently as a freelancer and looking for a **long-term, stable full-time engineering role**.
 
-My transition started from a real operational pain point: while owning day-to-day accounting workflows where accuracy and audit controls are non-negotiable, I began engineering internal automation tools (`Robot SAP`, invoice journals, reconciliation utilities) that **reclaimed 1,000+ hours annually** across the team.
+My transition started from a real operational pain point: while owning day-to-day accounting workflows where accuracy and audit controls are non-negotiable, I began engineering internal automation tools (**`Sapilot`** — evolved from the legacy `Robot SAP` VBA engine into a standalone `.NET 10` WPF platform — alongside invoice journals and reconciliation utilities) that **reclaimed 1,000+ hours annually** across the team.
 
-From there, I went all-in on software engineering — designing and shipping standalone **fintech execution engines, local-first desktop systems, deterministic AI agent tooling, and interactive web applications** across **Python**, **C# / .NET 10**, **Node.js 22**, and **React / TypeScript**, backed by **1,141+ automated tests**.
+From there, I went all-in on software engineering — designing and shipping standalone **fintech execution engines, local-first desktop systems, deterministic AI agent tooling, and interactive web applications** across **Python**, **C# / .NET 10**, **Node.js 22**, and **React / TypeScript**, backed by **2,627+ automated tests**.
 
 ---
 
@@ -40,64 +40,105 @@ From there, I went all-in on software engineering — designing and shipping sta
   </picture>
 </div>
 
-### [`Robot SAP (v3.56)`](./ROBOT-SAP-SHOWCASE.md) — Enterprise SAP GUI, ServiceNow & PDF Automation Engine
-[![Architectural Case Study](https://img.shields.io/badge/Case%20Study-Full%20Architecture%20%26%20Visual%20Tour-0D9488)](./ROBOT-SAP-SHOWCASE.md)
-![Version v3.56](https://img.shields.io/badge/version-v3.56%20(56%20releases)-2F6FED)
-![Core: Excel VBA + Win32](https://img.shields.io/badge/Core-Excel%20VBA%20%2B%20Win32%20(24.9k%20LOC)-1E9E5A)
-![Web: Edge WebDriver / CDP](https://img.shields.io/badge/ServiceNow-Edge%20CDP%20%2B%20Shadow%20DOM-0078D7)
-![Build & PDF: Python 3](https://img.shields.io/badge/Build%20%26%20PDF-Pure%20Python%20(6.7k%20LOC)-3776AB?logo=python&logoColor=white)
-![Tests: 20 Suites](https://img.shields.io/badge/tests-20%20automated%20suites-238636)
+### [`Sapilot (v2.4.1)`](https://github.com/iulian880/sapilot) — Standalone Windows SAP GUI, ServiceNow & Billing Automation Engine
+[![CI](https://github.com/iulian880/sapilot/actions/workflows/ci.yml/badge.svg)](https://github.com/iulian880/sapilot/actions/workflows/ci.yml)
+[![Latest Release](https://img.shields.io/badge/release-v2.4.1-38BDF8?style=flat&labelColor=0F1629)](https://github.com/iulian880/sapilot/releases/latest)
+![.NET 10 WPF | Win32](https://img.shields.io/badge/.NET%2010-WPF%20%7C%20Win32-512BD4?logo=dotnet&logoColor=white)
+![Tests: 1,486](https://img.shields.io/badge/tests-1%2C486%20passing-238636)
+![Zero SAP Scripting](https://img.shields.io/badge/SAP%20GUI%20Scripting-Not%20Required-F59E0B)
 
-Self-contained, zero-install desktop automation engine built for locked-down corporate Windows workstations where **SAP GUI Scripting is disabled**, **third-party RPA licenses / admin privileges are unavailable**, and **credentials cannot be stored in files**:
+Full ground-up migration of the legacy Excel/VBA **Robot SAP** workbook into a **15-project `.NET 10` / WPF** standalone Windows application — built for locked-down corporate workstations where **SAP GUI Scripting is disabled**, **WebDriver/Python/admin rights are unavailable**, and **credentials cannot be stored in files**:
 
-- **Responsive 5-Breakpoint "Pupitru" Command Center (`L`, `M`, `SL`, `S`, `XS`):** Pure-VBA layout solver (`PanouAranjare.bas`) computes exact shape geometry in points with zero scrolling, **zero focus theft** (mutates shapes in-place without `Activate`/`Select` so SAP GUI stays uninterrupted), adaptive **GDI screen-stability detection**, and one-click **`▶ Continua de la pasul N`** recovery.
-- **Hybrid ServiceNow Automation (Edge WebDriver/CDP + Shadow DOM):** Attaches to a dedicated corporate SSO Edge profile (zero stored passwords), executes fast ticket/attachment operations via in-session REST (`X-UserToken`), and falls back to **Shadow-DOM modal traversal** when field-level ACLs block REST state transitions.
-- **Zero-Excel Cross-Platform Build Pipeline:** Keeps 100% of its ~24,900 lines of VBA across 39 modules in plain-text Git-tracked files and compiles `.xlsm` binaries and `vbaProject.bin` deterministically on macOS/Linux without Excel via a pure-Python **MS-OVBA 2.4.1 LZ77 + OLE/CFB** compiler and custom static linter (`vbalint.py`).
-- **End-to-End PDF Binder & Byte-for-Byte Verification:** Captures SAP-printed invoice PDFs from Outlook COM, verifies document numbers, appends formatted product tables, and merges `.msg`/Excel/PDF attachments atomically (`os.replace`) via a self-deploying embedded Python helper (`pypdf`, `extract-msg`).
-- **Functional Core (`*Logica.bas`) & 20 Headless Test Suites:** Decouples business logic from Excel/Win32 objects to test 218 layout permutations, 1,000-row mobile table shifts, keystroke-to-step recording, Node.js `jsdom` Shadow-DOM scripts, and 32-bit ARX licensing headlessly on every build.
+- **Native Win32 SAP Engine & Battery-Aware Pacing:** Session-pinned `SAP_FRONTEND_SESSION` automation (`WM_GETTEXT` multi-part status bar, `Button(4001)` SHA-256 + HSV icon classifier with **1-click guided theme calibration** for Dark/Quartz/Belize, layout-safe paced `SendInput`, `GetSystemPowerStatus` auto-prudent battery mode, `Rapid` / `Echilibrat` / `Prudent` speed presets, and zero focus theft).
+- **Direct WebSocket Edge CDP ServiceNow & Pre-flight Preview:** Zero-driver CDP integration over the operator's authenticated Edge session (with background anti-throttling & WebSocket timeout self-recovery), **1–2 s read-only Pre-flight Form Preview** (template, Net/VAT/Gross/Currency/VAT Code/PO, Share folder preview & missing fields before touching SAP), live visual batch queue (`✓`, `⏳`, `⚠`, `⏭`) with rolling **ETA** & 1-click skip, Shadow DOM approvals, and `Propose Solution`.
+- **Pure `.NET 10` Document, PDF, OCR & Share Pipeline:** `ClosedXML`/`ExcelDataReader` form recognition across 4 shipped ERP flows (298 steps, 12 templates), single-instance batched Excel COM rendering with primary attachment **fit-to-page**, `PDFsharp`/`PdfPig` layout-aware binder assembly & verification, `Tesseract` OCR, adaptive Classic Outlook mail watcher, and automatic Share archiving with 1-click Explorer/ServiceNow links + daily throughput & CSV export in `Rezultate`.
+- **Lossless SQLite WAL Recovery, SENTRY & Rich Black Box Diagnostics:** Strict `TEST`/`REAL` confirmation cards, `Pause`/hot-corner kill switch, autonomous idle-triggered **SENTRY** monitor, event-driven Win32 workflow recorder with floating HUD, and 8-report **Black Box** bundles (`timings.txt`, `outlook.txt`, `servicenow.txt`, `campuri_extrase.txt`, `binder_plan.txt`, `config_timpi.txt`, `ferestre_win32.txt` + screenshots) on every stop.
 
 <p align="center">
-  <a href="./ROBOT-SAP-SHOWCASE.md">
-    <img src="./assets/robot-sap/01-pupitru-command-center.png" alt="Robot SAP v3.56 — Dark Responsive Pupitru Command Center" width="100%" />
+  <a href="https://github.com/iulian880/sapilot">
+    <img src="https://raw.githubusercontent.com/iulian880/sapilot/main/docs/assets/sapilot-banner.png" alt="Sapilot — Automated SAP Billing Engine (WPF / .NET 10)" width="100%" />
   </a>
-  <br />
-  <sub><strong>Robot SAP v3.56</strong> — Dark responsive command center running alongside SAP GUI (anonymized demo data). <a href="./ROBOT-SAP-SHOWCASE.md"><strong>Read the full Architectural Case Study →</strong></a></sub>
 </p>
 
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/iulian880/sapilot">
+        <img src="https://raw.githubusercontent.com/iulian880/sapilot/main/docs/manual/img/03-pupitru-test.png" alt="Sapilot — Liquid Prism Pupitru Cockpit" width="100%" />
+      </a>
+      <br />
+      <sub><strong>Sapilot Cockpit (<code>Pupitru</code>)</strong> — Liquid Prism WPF glass UI, 5 adaptive side-by-side breakpoints, pre-flight preview &amp; live batch queue</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/iulian880/sapilot">
+        <img src="https://raw.githubusercontent.com/iulian880/sapilot/main/docs/manual/img/05-confirmare-real.png" alt="Sapilot — Pre-Run REAL Confirmation" width="100%" />
+      </a>
+      <br />
+      <sub><strong>Pre-Run REAL Confirmation &amp; Safe Recovery</strong> — Explicit SAP system, ticket scope &amp; exact side-effects before any write</sub>
+    </td>
+  </tr>
+</table>
+
 <details>
-  <summary><strong>View 4 More Robot SAP Screens</strong> (Responsive Breakpoints, Declarative Step Editor, Audit Journal &amp; Multi-ERP Config Matrix)</summary>
+  <summary><strong>View More Sapilot Screens</strong> (Results &amp; Daily Summary, Read-Only Diagnostics &amp; Theme Calibration, Narrow Side-by-Side Strip &amp; Recorder)</summary>
   <br />
   <table>
     <tr>
       <td width="50%" valign="top">
-        <a href="./ROBOT-SAP-SHOWCASE.md">
-          <img src="./assets/robot-sap/02-pupitru-responsive-modes.png" alt="Responsive Pupitru Breakpoints" width="100%" />
+        <a href="https://github.com/iulian880/sapilot">
+          <img src="https://raw.githubusercontent.com/iulian880/sapilot/main/docs/manual/img/11-rezultate.png" alt="Sapilot Results & Audit Journal" width="100%" />
         </a>
         <br />
-        <sub><strong>5 Adaptive Breakpoints</strong> — Half-screen REAL mode with one-click step resume, quarter-screen summary, and ultra-compact HUD strip</sub>
+        <sub><strong>Results &amp; Daily Reporting</strong> — Ticket-first invoice summary, Share/ServiceNow quick links, CSV export &amp; 7-day verification alerts</sub>
       </td>
       <td width="50%" valign="top">
-        <a href="./ROBOT-SAP-SHOWCASE.md">
-          <img src="./assets/robot-sap/03-steps-editor-live-tracking.png" alt="Declarative Steps Editor with Live Tracking" width="100%" />
+        <a href="https://github.com/iulian880/sapilot">
+          <img src="https://raw.githubusercontent.com/iulian880/sapilot/main/docs/manual/img/16-diagnostic-rezultat.png" alt="Sapilot Diagnostics & Guided Theme Calibration" width="100%" />
         </a>
         <br />
-        <sub><strong>Declarative Steps Editor (<code>Pasi_*</code>)</strong> — Editable workflow tables with syntax validation and live row-by-row execution tracking</sub>
+        <sub><strong>Read-Only Diagnostics &amp; 1-Click Theme Calibration</strong> — Environment probes &amp; guided <code>Button(4001)</code> icon calibration</sub>
       </td>
     </tr>
     <tr>
       <td width="50%" valign="top">
-        <a href="./ROBOT-SAP-SHOWCASE.md">
-          <img src="./assets/robot-sap/04-results-two-views.png" alt="Two-View Results Sheet — Summary and Audit Journal" width="100%" />
+        <a href="https://github.com/iulian880/sapilot">
+          <img src="https://raw.githubusercontent.com/iulian880/sapilot/main/docs/manual/img/09-banda-detalii.png" alt="Sapilot Compact Side-by-Side Strip" width="100%" />
         </a>
         <br />
-        <sub><strong>Two-View Results &amp; Audit Log (<code>Rezumat</code> / <code>Jurnal</code>)</strong> — Order-to-invoice sequence reconciliation &amp; 7-day verification alerts</sub>
+        <sub><strong>Adaptive Side-by-Side Strip (<code>XS</code>)</strong> — Zero-focus-theft compact HUD sitting beside SAP GUI</sub>
+      </td>
+      <td width="50%" valign="top">
+        <a href="https://github.com/iulian880/sapilot">
+          <img src="https://raw.githubusercontent.com/iulian880/sapilot/main/docs/manual/img/13-invatare.png" alt="Sapilot Workflow Recorder" width="100%" />
+        </a>
+        <br />
+        <sub><strong>Win32 Workflow Recorder &amp; Interpreter</strong> — Record new SAP flows, learn Excel templates &amp; export redacted traces</sub>
+      </td>
+    </tr>
+  </table>
+</details>
+
+<details>
+  <summary><strong>Legacy Predecessor: <a href="https://github.com/iulian880/robot-sap">Robot SAP (Excel VBA · v4.12 — Discontinued)</a></strong> — Migrated to Sapilot</summary>
+  <br />
+  <p>
+    Before migrating to standalone WPF/.NET 10 as <a href="https://github.com/iulian880/sapilot"><strong>Sapilot</strong></a>, the engine was originally engineered inside Excel VBA + Win32 API + a pure-Python MS-OVBA/CFB zero-Excel compiler across 47 modules and 25 headless test suites. Development on the VBA edition has been terminated; the sanitized public archive lives at <a href="https://github.com/iulian880/robot-sap"><strong><code>iulian880/robot-sap</code></strong></a> and the full VBA case study is preserved in <a href="./ROBOT-SAP-SHOWCASE.md"><strong><code>ROBOT-SAP-SHOWCASE.md</code></strong></a>.
+  </p>
+  <table>
+    <tr>
+      <td width="50%" valign="top">
+        <a href="./ROBOT-SAP-SHOWCASE.md">
+          <img src="./assets/robot-sap/01-pupitru-command-center.png" alt="Legacy Robot SAP VBA Command Center" width="100%" />
+        </a>
+        <br />
+        <sub><strong>Legacy Robot SAP (VBA)</strong> — Original 5-breakpoint pure-VBA Pupitru command center</sub>
       </td>
       <td width="50%" valign="top">
         <a href="./ROBOT-SAP-SHOWCASE.md">
-          <img src="./assets/robot-sap/05-config-inheritance.png" alt="Multi-System Configuration Matrix with Inheritance" width="100%" />
+          <img src="./assets/robot-sap/02-pupitru-responsive-modes.png" alt="Legacy Robot SAP Responsive Breakpoints" width="100%" />
         </a>
         <br />
-        <sub><strong>Hierarchical Multi-ERP Configuration</strong> — Shared <code>Comun</code> defaults, amber per-system overrides (<code>S4</code>, <code>PT</code>, <code>POE</code>, <code>EP1</code>) &amp; one-click version migration</sub>
+        <sub><strong>Responsive VBA Breakpoints</strong> — Foundation for Sapilot's native WPF Liquid Prism architecture</sub>
       </td>
     </tr>
   </table>
@@ -105,7 +146,7 @@ Self-contained, zero-install desktop automation engine built for locked-down cor
 
 ### Companion Finance Operations Automation Suite
 
-Alongside **Robot SAP**, I engineered a suite of internal finance tools that together save **1,000+ hours annually** across the team:
+Alongside **Sapilot** (and its VBA predecessor **Robot SAP**), I engineered a suite of internal finance tools that together save **1,000+ hours annually** across the team:
 - **`Contorizator Facturi v2` (`invoice-counter`):** Daily invoice and ticket journal with single/bulk entry panel, search, open-items tracking, reporting, and monthly leasing checklist — built via a deterministic Python pipeline (`openpyxl` → LibreOffice recalculation → `.xlsm` VBA packager) verified by `pytest`.
 - **Offline `VF04` Invoice-to-Order Sequence Reconciler (`se16-invoice-sorter`):** Zero-network single-file browser utility (`SheetJS` + Node.js `jsdom` test suite) that maps SAP `VF04` Sold-To-grouped billing numbers back into the exact original sales-order sequence while blocking count mismatches, duplicates, or malformed document IDs.
 - **ERP Mass-Upload & Intercompany Recharge Pipelines:** Automated Python and VBA validation, transformation, and batch-generation tools for high-volume ERP mass uploads and monthly cost-charge forwarding.
@@ -255,9 +296,9 @@ Editorial bilingual (**English / Romanian**) storefront and interactive ordering
 
 ## How I Engineer Software
 
-- **Fail-closed by default:** Ambiguous trading signals escalate to manual review instead of guessing (`tgmt5`); destructive shell chains and unbacked `.xlsm` writes hard-block at the tool boundary (`ultimate-claude`); unexpected SAP dialogs halt and offer one-click step resume (`Robot SAP`); missed notifications wait for explicit confirmation (`noti-relay`).
-- **Idempotency & crash recovery first:** Every order commits to SQLite WAL before broker dispatch (`tgmt5`); PDF binders merge atomically via `os.replace` and verify attachments byte-for-byte (`Robot SAP`); persistent queues swap via `.tmp` files (`noti-relay`); SQL migrations enforce checksums inside per-migration transactions (`finance-os`).
-- **Deterministic core, thin imperative shell:** Business logic, risk rules, parsers, layout solvers, and scheduling math stay decoupled from UI, OS APIs, and network I/O so they run in fast headless suites (**1,141 public tests + 20+ headless enterprise suites**).
+- **Fail-closed by default:** Ambiguous trading signals escalate to manual review instead of guessing (`tgmt5`); destructive shell chains and unbacked `.xlsm` writes hard-block at the tool boundary (`ultimate-claude`); unexpected SAP dialogs and unverified status icons halt fail-closed and offer safe step resume (`Sapilot`); missed notifications wait for explicit confirmation (`noti-relay`).
+- **Idempotency & crash recovery first:** Every order commits to SQLite WAL before broker dispatch (`tgmt5`); SAP/ServiceNow runs persist granular closure checkpoints in SQLite WAL and verify PDF attachments byte-for-byte (`Sapilot`); persistent queues swap via `.tmp` files (`noti-relay`); SQL migrations enforce checksums inside per-migration transactions (`finance-os`).
+- **Deterministic core, thin imperative shell:** Business logic, risk rules, parsers, layout solvers, and scheduling math stay decoupled from UI, OS APIs, and network I/O so they run in fast headless suites (**2,627+ automated public tests** (`1,486` Sapilot · `530` Finance OS · `299` TGMT5 · `176` ultimate-claude · `136` NotiRelay)).
 - **Engineered for real-world constraints:** Zero-install `.xlsm` engines and single portable executables, minimal or zero runtime dependencies, per-user storage without administrator rights, OS Keyring / DPAPI secret hygiene, and automatic secret redaction in logs.
 
 ---
