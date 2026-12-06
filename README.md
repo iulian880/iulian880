@@ -284,7 +284,7 @@ Editorial bilingual (**English / Romanian**) storefront and interactive ordering
     </td>
     <td width="50%" valign="top">
       <a href="https://iulian880.github.io/food-heals/">
-        <img alt="food-heals — Bilingual Organic Culinary Platform" src="./assets/food-heals-desktop.png" width="100%">
+        <img alt="food-heals — Bilingual Organic Culinary Platform" src="https://raw.githubusercontent.com/iulian880/food-heals/master/docs/design-review/1440-en-hero.jpg" width="100%">
       </a>
       <br />
       <sub><strong>food-heals</strong> — Bilingual (EN/RO) editorial storefront, 5-zone Timișoara sync &amp; interactive macro ledger (<a href="https://iulian880.github.io/food-heals/">Live Demo ↗</a>)</sub>
