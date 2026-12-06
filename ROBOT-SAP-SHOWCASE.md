@@ -1,7 +1,7 @@
 > [!IMPORTANT]
-> **Migrated to WPF / .NET 10 — Active Development Continues Under [Sapilot (`iulian880/sapilot`)](https://github.com/iulian880/sapilot)**
+> **Migrated to WPF / .NET 10 — Active Development Continues Under [Sapilot](./README.md#sapilot-v241--standalone-windows-sap-gui-servicenow--billing-automation-engine)**
 >
-> Development of the legacy Excel/VBA **Robot SAP** workbook (`v4.12`) has been terminated following full migration to [**Sapilot**](https://github.com/iulian880/sapilot) (`.NET 10` WPF, 15 projects, 1,486 automated tests). The sanitized public archive of the VBA edition is preserved at [`iulian880/robot-sap`](https://github.com/iulian880/robot-sap).
+> Development of the legacy Excel/VBA **Robot SAP** workbook (`v4.12`) has been terminated following full migration to [**Sapilot**](./README.md#sapilot-v241--standalone-windows-sap-gui-servicenow--billing-automation-engine) (`.NET 10` WPF, 15 projects, 1,486 automated tests — private enterprise repository). The sanitized public archive of the VBA edition is preserved at [`iulian880/robot-sap`](https://github.com/iulian880/robot-sap).
 
 <p>
   <a href="./README.md"><strong>← Back to Iulian Petcu's GitHub Profile</strong></a>

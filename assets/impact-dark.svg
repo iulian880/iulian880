@@ -25,23 +25,23 @@
 
     <!-- Node 2: Runtime Engine -->
     <rect x="248" y="46" width="204" height="114" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1" />
-    <text x="264" y="69" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.8">02 · RUNTIME ENGINE</text>
-    <text x="264" y="92" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Declarative Automation</text>
-    <text x="264" y="112" fill="#9BA7B4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">· Win32 API · Focus-safe UI</text>
+    <text x="264" y="69" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.8">02 · SAPILOT (.NET 10)</text>
+    <text x="264" y="92" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Standalone WPF Engine</text>
+    <text x="264" y="112" fill="#9BA7B4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">· Win32 SAP · Focus-safe UI</text>
     <text x="264" y="129" fill="#9BA7B4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">· Edge CDP + Shadow DOM</text>
-    <text x="264" y="146" fill="#9BA7B4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">· Embedded Python PDF</text>
+    <text x="264" y="146" fill="#9BA7B4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">· Pure .NET PDF, OCR &amp; Mail</text>
 
     <!-- Arrow 2 -->
     <line x1="456" y1="103" x2="474" y2="103" stroke="#484F58" stroke-width="1.5" />
     <polygon points="473,99 480,103 473,107" fill="#484F58" />
 
-    <!-- Node 3: Build & CI -->
+    <!-- Node 3: Reliability & QA -->
     <rect x="482" y="46" width="198" height="114" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1" />
-    <text x="498" y="69" fill="#A78BFA" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.8">03 · BUILD &amp; QA</text>
-    <text x="498" y="92" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Zero-Excel CI Pipeline</text>
-    <text x="498" y="112" fill="#9BA7B4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">· Pure-Python MS-OVBA/CFB</text>
-    <text x="498" y="129" fill="#9BA7B4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">· Custom static VBA linter</text>
-    <text x="498" y="146" fill="#9BA7B4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">· 20+ headless test suites</text>
+    <text x="498" y="69" fill="#A78BFA" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.8">03 · RELIABILITY &amp; QA</text>
+    <text x="498" y="92" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Fail-Closed Delivery</text>
+    <text x="498" y="112" fill="#9BA7B4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">· 15-project Clean Arch.</text>
+    <text x="498" y="129" fill="#9BA7B4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">· SQLite WAL crash recovery</text>
+    <text x="498" y="146" fill="#9BA7B4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">· 1,486 automated CI tests</text>
 
     <!-- Arrow 3 -->
     <line x1="684" y1="103" x2="702" y2="103" stroke="#2DD4BF" stroke-width="1.5" />

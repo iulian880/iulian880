@@ -2,31 +2,51 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
-    <img alt="Iulian Petcu — Software Engineer · Automation, Fintech & AI Tooling" src="./assets/hero-dark.svg" width="100%">
+    <img alt="Iulian Petcu — Software Engineer · .NET/C#, Python &amp; Enterprise Automation" src="./assets/hero-dark.svg" width="100%">
   </picture>
 </div>
 
 <p align="center">
-  <a href="mailto:petcuiulian@icloud.com"><strong>petcuiulian@icloud.com</strong></a>
+  <a href="mailto:petcuiulian@icloud.com"><img alt="Email Iulian Petcu" src="https://img.shields.io/badge/Email-petcuiulian%40icloud.com-0D9488?style=for-the-badge&logo=maildotru&logoColor=white"></a>
+  <a href="#hiring-details--contact"><img alt="Open to Full-Time Roles" src="https://img.shields.io/badge/Open%20to-Full--Time%20%7C%20Remote%20(EU)%20%2F%20Timi%C8%99oara-1E293B?style=for-the-badge"></a>
+  <a href="https://iulian880.github.io/food-heals/"><img alt="Live Web Demos" src="https://img.shields.io/badge/Live%20Demo-food--heals-22593B?style=for-the-badge"></a>
+  <a href="https://iulian880.github.io/monster-slayer/"><img alt="Live Game Demo" src="https://img.shields.io/badge/Live%20Demo-monster--slayer-B45309?style=for-the-badge"></a>
+</p>
+
+<p align="center">
+  <a href="#recruiter-snapshot--at-a-glance">At a Glance</a>
   &nbsp;·&nbsp;
   <a href="#enterprise-automation-1000-hours-saved-annually">Enterprise (Sapilot)</a>
   &nbsp;·&nbsp;
   <a href="#fintech--desktop-systems">Fintech &amp; Desktop</a>
   &nbsp;·&nbsp;
-  <a href="#interactive-web--frontend-engineering">Interactive Web</a>
+  <a href="#interactive-web--frontend-engineering">Live Web Apps</a>
   &nbsp;·&nbsp;
   <a href="#how-i-engineer-software">Principles</a>
   &nbsp;·&nbsp;
   <a href="#technical-stack">Tech Stack</a>
+  &nbsp;·&nbsp;
+  <a href="#hiring-details--contact">Hiring &amp; Contact</a>
 </p>
 
 ---
 
-**Applied Computer Science graduate** transitioning full-time into **Software Engineering** after **5+ years as a Financial Accountant** in Fortune Global 500 enterprise operations — currently building software independently as a freelancer and looking for a **long-term, stable full-time engineering role**.
+## Recruiter Snapshot — At a Glance
 
-My transition started from a real operational pain point: while owning day-to-day accounting workflows where accuracy and audit controls are non-negotiable, I began engineering internal automation tools (**`Sapilot`** — evolved from the legacy `Robot SAP` VBA engine into a standalone `.NET 10` WPF platform — alongside invoice journals and reconciliation utilities) that **reclaimed 1,000+ hours annually** across the team.
+**Software Engineer** with a **B.Sc. in Applied Computer Science** and **5+ years of Fortune Global 500 financial accounting experience** — combining rare business-domain fluency with end-to-end engineering ownership across **C# / .NET 10**, **Python**, and **React / TypeScript**.
 
-From there, I went all-in on software engineering — designing and shipping standalone **fintech execution engines, local-first desktop systems, and interactive web applications** across **C# / .NET 10**, **Python**, and **React / TypeScript**, backed by **2,451+ automated tests**.
+- **Proven Business Impact:** Built and shipped internal SAP & finance automation tools (**Sapilot** + companion reconciliation utilities) that **reclaimed 1,000+ hours/year** in live corporate operations — without admin rights, external RPA licenses, or SAP Scripting.
+- **Production Engineering Rigor:** Every system is backed by clean architecture, crash-safe persistence (`SQLite WAL`), CI pipelines, and **2,451+ automated tests** (`1,486` Sapilot · `530` Finance OS · `299` TGMT5 · `136` NotiRelay).
+- **Target Full-Time Roles:** Software Engineer (`.NET / C#`, `Python`, `Desktop / Backend`, `Enterprise Automation`, `Full-Stack`) · **EU Citizen** · **English (C1)**, **Romanian (Native)**, **German (B1)** · **Remote (EU)** or **Timișoara (Hybrid / On-site)**.
+
+| Project | What It Solves (Plain English) | Core Stack | Verification / Access |
+| :--- | :--- | :--- | :--- |
+| **[`Sapilot`](#sapilot-v241--standalone-windows-sap-gui-servicenow--billing-automation-engine)** | Automates SAP billing, ServiceNow tickets, Outlook PDFs & Share archiving on locked-down corporate PCs (**1,000+ hrs/yr saved**) | `C#` · `.NET 10 WPF` · `Win32` · `Edge CDP` · `SQLite` | Private Enterprise · **1,486 tests** · [Screens ↓](#sapilot-v241--standalone-windows-sap-gui-servicenow--billing-automation-engine) |
+| **[`finance-os`](https://github.com/iulian880/finance-os)** | Portable local-first desktop workspace for finance tasks, reminders, RO public holidays & 50-step transactional Undo | `C#` · `.NET 10 WPF` · `Dapper` · `SQLite FTS5` | Public Code · **530 tests** · [Repo ↗](https://github.com/iulian880/finance-os) |
+| **[`tgmt5`](https://github.com/iulian880/tgmt5)** | Fail-closed desktop execution & 16-rule risk engine turning Telegram trading signals into idempotent MetaTrader 5 orders | `Python 3.12` · `PySide6` · `Telethon` · `SQLite WAL` | Public Code · **299 tests** · [Repo ↗](https://github.com/iulian880/tgmt5) |
+| **[`noti-relay`](https://github.com/iulian880/noti-relay)** | Zero-dependency encrypted Windows tray utility forwarding Teams, Outlook, calendar & battery alerts to mobile via HTTPS | `C#` · `.NET 10 WPF` · `WinRT` · `COM` · `DPAPI` | Public Code · **136 tests** · [Repo ↗](https://github.com/iulian880/noti-relay) |
+| **[`food-heals`](https://github.com/iulian880/food-heals)** | Bilingual (`EN`/`RO`) organic culinary storefront with dietary filters, live macro ledger, 5-zone dispatch & **Lighthouse 100** | `React 19` · `TypeScript` · `Tailwind v4` · `GSAP` | **[Live Demo ↗](https://iulian880.github.io/food-heals/)** · [Repo ↗](https://github.com/iulian880/food-heals) |
+| **[`monster-slayer`](https://github.com/iulian880/monster-slayer)** | 60fps HTML5 Canvas tactical reflex browser game with procedural Web Audio synthesis & deterministic daily runs | `React` · `TypeScript` · `HTML5 Canvas` · `Web Audio` | **[Play Live ↗](https://iulian880.github.io/monster-slayer/)** · [Repo ↗](https://github.com/iulian880/monster-slayer) |
 
 ---
 
@@ -46,6 +66,8 @@ From there, I went all-in on software engineering — designing and shipping sta
 ![.NET 10 WPF | Win32](https://img.shields.io/badge/.NET%2010-WPF%20%7C%20Win32-512BD4?logo=dotnet&logoColor=white)
 ![Tests: 1,486](https://img.shields.io/badge/tests-1%2C486%20passing-238636)
 ![Zero SAP Scripting](https://img.shields.io/badge/SAP%20GUI%20Scripting-Not%20Required-F59E0B)
+
+> **Business value:** Turns repetitive multi-system Order-to-Cash billing (ServiceNow → Excel → SAP GUI → Outlook → PDF binder → Share archive) into a guided, crash-safe workflow that saves **1,000+ team hours per year** with zero RPA licensing cost.
 
 Full ground-up migration of the legacy Excel/VBA **Robot SAP** workbook into a **15-project `.NET 10` / WPF** standalone Windows application — built for locked-down corporate workstations where **SAP GUI Scripting is disabled**, **WebDriver/Python/admin rights are unavailable**, and **credentials cannot be stored in files**:
 
@@ -163,6 +185,8 @@ Three standalone public systems engineered end-to-end with **965 automated tests
 ![Python 3.12+](https://img.shields.io/badge/Python-3.12%2B-3776AB?logo=python&logoColor=white)
 ![Tests: 299](https://img.shields.io/badge/tests-299%20passing-238636)
 
+> **Business value:** Eliminates human execution mistakes and emotional over-trading by enforcing deterministic signal parsing, strict drawdown limits, and full auditability before any order reaches the broker.
+
 Windows desktop execution engine (`PySide6 + qasync`, `Telethon`, `SQLite WAL`, official `MetaTrader5` API) engineered so **every failure mode defaults to doing nothing**:
 - **Deterministic signal parser** (zero LLM hallucination risk) with strict geometry, negation, and conditional guards; ambiguous messages route to Manual Review.
 - **16-rule persisted Risk Engine** (daily loss & drawdown lockouts, streak circuit breaker, correlated exposure, margin, spread, UTC sessions) + broker-driven `order_calc_profit()` sizing across 6 modes.
@@ -258,6 +282,8 @@ Windows desktop execution engine (`PySide6 + qasync`, `Telethon`, `SQLite WAL`, 
 ![SQLite + Dapper + FTS5](https://img.shields.io/badge/Storage-SQLite%20WAL%20%2B%20FTS5-003B57?logo=sqlite&logoColor=white)
 ![Tests: 530](https://img.shields.io/badge/tests-530%20passing-238636)
 
+> **Business value:** Gives finance & accounting teams a fast, zero-install task, deadline, and Romanian holiday workspace that works completely offline on restricted corporate laptops.
+
 Single-file portable Windows desktop workspace (`WPF`, `CommunityToolkit.Mvvm`, `Dapper`, `SQLite`) tailored for finance/accounting routines on locked-down machines (no install, no cloud):
 - **6-project Clean Architecture** with dependency rules enforced automatically by `FinanceOS.Architecture.Tests` and a domain core decoupled from UI, storage, and Windows APIs.
 - **Transactional 50-action Undo** across multi-entity batches, statement-by-statement checksummed SQL migrations, integrity checks on startup, and automated daily/pre-migration backup recovery.
@@ -328,6 +354,8 @@ Single-file portable Windows desktop workspace (`WPF`, `CommunityToolkit.Mvvm`, 
 ![C# / .NET 10](https://img.shields.io/badge/C%23-.NET%2010%20WPF-512BD4?logo=dotnet&logoColor=white)
 ![Zero Runtime Deps](https://img.shields.io/badge/runtime%20deps-0-0D9488)
 ![Tests: 136](https://img.shields.io/badge/tests-136%20passing-238636)
+
+> **Business value:** Keeps remote and hybrid professionals responsive to critical Teams, Outlook, and meeting alerts away from their desk without installing bloated cloud agents or exposing secrets.
 
 Portable Windows tray utility (**zero runtime NuGet dependencies**, signed sparse-MSIX / single `.exe`, no admin rights) forwarding Microsoft Teams messages, Outlook desktop toasts (`UserNotificationListener` WinRT), classic Outlook calendar updates & reminders (leak-free late-bound COM), and laptop low-battery warnings over HTTPS via `ntfy`:
 - **Windows DPAPI (`CurrentUser`) encryption** with `ZeroMemory` buffer wiping for per-category ntfy topics and the atomic `.tmp`-swapped durable delivery queue.
@@ -415,12 +443,18 @@ Editorial bilingual (**English / Romanian**) storefront and interactive ordering
 
 ---
 
-## Background & Contact
+## Hiring Details & Contact
 
-- **Career Path:** 5+ years as Financial Accountant in enterprise operations (where I automated 1,000+ hrs/yr of team workflows) → Independent / Freelance Software Developer → **Seeking a stable, full-time Software Engineering role**
-- **Education:** B.Sc. in Applied Computer Science — West University of Timișoara (2017–2020)
-- **Languages:** Romanian (Native) · English (C1 — Cambridge CAE) · German (B1)
-- **Currently Exploring:** RAG pipelines over financial documents, deterministic LLM agent workflows, FastAPI & containerized backend services
-- **Availability:** Open to **full-time Remote (EU)** and **Timișoara (Hybrid / On-site)** engineering roles — Software Engineering, Automation, Fintech & AI Tooling
+| | |
+| :--- | :--- |
+| **Target Roles** | Software Engineer — **C# / .NET**, **Python**, **Desktop / Backend**, **Enterprise Automation**, **Full-Stack** |
+| **Location & Availability** | Timișoara, Romania · Open to **Full-Time Remote (EU)** and **Timișoara (Hybrid / On-site)** |
+| **Work Authorization** | **EU Citizen (Romania)** — authorized to work across the European Union without sponsorship |
+| **Background** | **B.Sc. in Applied Computer Science** (West University of Timișoara, 2017–2020) + **5+ years Fortune Global 500 Financial Accounting** (O2C, ERP/SAP, Audit & Controls) |
+| **Languages** | **Romanian** (Native) · **English** (C1 — Cambridge CAE) · **German** (B1) |
+| **Currently Exploring** | RAG pipelines over financial documents, FastAPI & containerized backend services |
+| **Direct Contact** | **[petcuiulian@icloud.com](mailto:petcuiulian@icloud.com)** — happy to share CV, architecture walkthroughs, or live demos of Sapilot on request |
 
-📫 **Reach me directly:** [petcuiulian@icloud.com](mailto:petcuiulian@icloud.com)
+<p align="center">
+  <a href="mailto:petcuiulian@icloud.com"><img alt="Contact Iulian Petcu" src="https://img.shields.io/badge/Let's%20Talk-petcuiulian%40icloud.com-0D9488?style=for-the-badge&logo=maildotru&logoColor=white"></a>
+</p>
