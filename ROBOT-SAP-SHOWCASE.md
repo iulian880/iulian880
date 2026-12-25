@@ -2,8 +2,7 @@
 
 <p>
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/sapilot-v3/hero-phone-dark.webp">
-    <source media="(max-width: 600px)" srcset="assets/sapilot-v3/hero-phone-light.webp">
+    <source media="(max-width: 600px)" srcset="assets/sapilot-v3/hero-phone-dark.webp">
     <source media="(prefers-color-scheme: dark)" srcset="assets/sapilot-v3/hero-dark.webp">
     <img src="assets/sapilot-v3/hero-light.webp" width="100%" alt="Sapilot. From a ServiceNow ticket to an SAP invoice, without retyping a field. The app window shows a run that stopped at step 56 of 84 and asks whether the invoice exists in SAP.">
   </picture>
@@ -17,8 +16,7 @@ I work in finance at Bosch. For every billing request, I used to copy the detail
 
 <p>
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/sapilot-v3/stats-phone-dark.webp">
-    <source media="(max-width: 600px)" srcset="assets/sapilot-v3/stats-phone-light.webp">
+    <source media="(max-width: 600px)" srcset="assets/sapilot-v3/stats-phone-dark.webp">
     <source media="(prefers-color-scheme: dark)" srcset="assets/sapilot-v3/stats-dark.webp">
     <img src="assets/sapilot-v3/stats-light.webp" width="100%" alt="2,000+ invoices processed automatically. 0 data entry errors observed. At least 50% faster than our most experienced operator, by my estimate. 2,000+ hours saved a year by all my finance tools together, by my estimate.">
   </picture>
@@ -32,8 +30,7 @@ This is one of the four billing flows, step by step.
 
 <p>
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/sapilot-v3/run-phone-dark.webp">
-    <source media="(max-width: 600px)" srcset="assets/sapilot-v3/run-phone-light.webp">
+    <source media="(max-width: 600px)" srcset="assets/sapilot-v3/run-phone-dark.webp">
     <source media="(prefers-color-scheme: dark)" srcset="assets/sapilot-v3/run-dark.webp">
     <img src="assets/sapilot-v3/run-light.webp" width="100%" alt="One of the four billing flows has 84 steps. Step 56 saves the invoice. If the run stops during the save or after it, there are three cases. If the invoice number is on record, the run can continue from where it stopped. If there is no number but a person finds the invoice in SAP, the run continues after step 56. If there is no number and no invoice, step 56 runs again.">
   </picture>
