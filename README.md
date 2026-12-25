@@ -10,7 +10,7 @@
     <source media="(prefers-color-scheme: dark)" srcset="assets/profile/hero-dark-still.webp">
     <source type="image/heic" srcset="assets/profile/hero-light.webp">
     <source type="image/avif" srcset="assets/profile/hero-light.avif">
-    <img src="assets/profile/hero-light-still.webp" width="100%" alt="Iulian Petcu, AI Product Builder. I copied invoices into SAP. Now my app does it. Floppy disks slide into a retro computer and three of my apps open on its screen: Sapilot, Terafolio and Finance OS.">
+    <img src="assets/profile/hero-light-still.webp" width="100%" alt="Iulian Petcu, AI Product Builder. I know finance. I ship software. Floppy disks slide into a retro computer and three of my apps open on its screen: Sapilot, Terafolio and Finance OS.">
   </picture></a>
 </p>
 

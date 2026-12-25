@@ -10,7 +10,7 @@
 
 # Sapilot
 
-I work in finance at Bosch. For every billing request, I used to copy the details from ServiceNow into SAP by hand. So I built a Windows app that does it.
+I work in finance at Bosch, in Order to Cash. Sapilot is the Windows app I designed and built to take a billing request from its ServiceNow ticket all the way to an invoice in SAP.
 
 **[Try the simulation and read the case study](https://iulianpetcu.pages.dev/work/sapilot)** · [Read my CV (PDF)](https://iulianpetcu.pages.dev/resume/Iulian-Petcu-CV-EN.pdf) · [See my other projects](https://iulianpetcu.pages.dev) · [Email me](mailto:petcuiulian@icloud.com)
 
