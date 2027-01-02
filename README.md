@@ -85,11 +85,11 @@ I wrote the first version myself in Excel VBA. It’s now a native Windows app i
   <a href="https://github.com/iulian880/iulian880/blob/main/scripts/board.mjs"><picture>
     <source media="(max-width: 1023px)" srcset="https://raw.githubusercontent.com/iulian880/iulian880/board/board-phone-dark.svg">
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iulian880/iulian880/board/board-dark.svg">
-    <img src="https://raw.githubusercontent.com/iulian880/iulian880/board/board-light.svg" width="100%" alt="A board with 2,411 lights, one for each automated test I counted in five public repositories. Terafolio has 1,402, Finance OS 531, TGMT5 299, NotiRelay 176 and Monster Slayer 3. The dates at the bottom show when the tests were counted and when the board last read GitHub.">
+    <img src="https://raw.githubusercontent.com/iulian880/iulian880/board/board-light.svg" width="100%" alt="A board with 1,009 lights, one for each automated test I counted in four public repositories. Finance OS has 531, TGMT5 299, NotiRelay 176 and Monster Slayer 3. The dates at the bottom show when the tests were counted and when the board last read GitHub.">
   </picture></a>
 </p>
 
-Every morning, [a small script](https://github.com/iulian880/iulian880/blob/main/scripts/board.mjs) asks GitHub whether each project still passes its checks. If one doesn’t, its lights go out. Sapilot has 4,870 more tests, but its code is private, so they aren’t on the board.
+Every morning, [a small script](https://github.com/iulian880/iulian880/blob/main/scripts/board.mjs) asks GitHub whether each project still passes its checks. If one doesn’t, its lights go out. Sapilot has 4,870 more tests and Terafolio has 1,402, but their code is private, so they aren’t on the board.
 
 ## More about the other projects
 

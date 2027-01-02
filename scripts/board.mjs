@@ -7,18 +7,17 @@ import path from 'node:path'
 const owner = 'iulian880'
 
 // Tests that passed in the latest CI run of each repository, counted from its log.
-// Terafolio runs most of its browser tests on several screens. Each test is counted once.
+// Only public repositories are here: the token in the workflow can't read the private ones.
 // `width` is the size of the legend text in pixels.
 const counted = '2026-12-25'
 const suites = [
-  { repo: 'terafolio', name: 'Terafolio', tests: 1402, color: '#6c8efc', width: 99 },
   { repo: 'finance-os', name: 'Finance OS', tests: 531, color: '#95ce78', width: 107 },
   { repo: 'tgmt5', name: 'TGMT5', tests: 299, color: '#4fbdb6', width: 80 },
   { repo: 'noti-relay', name: 'NotiRelay', tests: 176, color: '#b490fb', width: 93 },
   { repo: 'monster-slayer', name: 'Monster Slayer', tests: 3, color: '#e36348', width: 117 },
 ]
-// These have a build to check, but no counted tests.
-const builds = [...suites.map((s) => s.repo), 'food-heals', 'between-layers-therapy-demo']
+// The last one has a build to check, but no counted tests.
+const builds = [...suites.map((s) => s.repo), 'between-layers-therapy-demo']
 
 const themes = {
   dark: { bg: '#131419', ink: '#f7f5ef', muted: '#b0b1bc', off: '#2b2e37', accent: '#ff6b39' },
@@ -61,8 +60,8 @@ export function draw({ theme, phone, status, date }) {
 
   const width = phone ? 390 : 846
   const left = phone ? 22 : 40
-  const pitch = phone ? 7 : 9
-  const size = phone ? 5 : 6
+  const pitch = phone ? 10 : 15
+  const size = phone ? 7 : 10
   const cols = Math.floor((width - left * 2 + pitch - size) / pitch)
   const rows = Math.ceil(total / cols)
   const top = phone ? 112 : 100
@@ -98,9 +97,9 @@ export function draw({ theme, phone, status, date }) {
   if (phone) {
     suites.forEach((s, k) => {
       const x = left + (k % 2) * 176
+      if (k && k % 2 === 0) y += 25
       legend += `<rect x="${x}" y="${y - 9}" width="9" height="9" fill="${status[s.repo] ? s.color : c.off}"/>`
       legend += text(x + 17, y, `${s.name} <tspan class="u">${n(s.tests)}</tspan>`, 'font-size="14"')
-      if (k % 2) y += 25
     })
     y += 38
   } else {
@@ -130,7 +129,7 @@ export function draw({ theme, phone, status, date }) {
 <style>@font-face{font-family:G;font-weight:400 700;src:url(data:font/woff2;base64,${font})}
 text{font-family:G,system-ui,sans-serif;fill:${c.ink}}.h{font-weight:650;letter-spacing:-${phone ? 1.1 : 1.35}px}.u{fill:${c.muted}}.a{fill:${c.accent}}
 .t{animation:t 4s steps(1) infinite}${blink}@keyframes t{0%{opacity:1}70%{opacity:.35}82%{opacity:1}88%{opacity:.35}94%{opacity:1}}
-.s{animation:s 9s steps(${Math.round((width + 120) / pitch / 2)}) infinite}@keyframes s{0%{transform:translateX(-120px)}70%,to{transform:translateX(${width}px)}}
+.s{animation:s 9s steps(${Math.round((width + 120) / pitch)}) infinite}@keyframes s{0%{transform:translateX(-120px)}70%,to{transform:translateX(${width}px)}}
 @media(prefers-reduced-motion:reduce){.t,.s{animation:none}.s{display:none}}</style>
 <defs><linearGradient id="g"><stop stop-color="${c.bg}" stop-opacity="0"/><stop offset=".5" stop-color="${theme === 'dark' ? '#fff' : c.bg}" stop-opacity="${theme === 'dark' ? 0.5 : 0.75}"/><stop offset="1" stop-color="${c.bg}" stop-opacity="0"/></linearGradient><clipPath id="c"><path d="${groups.join('').match(/ d="[^"]+"/g).map((d) => d.slice(4, -1)).join('')}"/></clipPath></defs>
 <rect width="${width}" height="${height}" fill="${c.bg}"/>${title}
