@@ -21,7 +21,7 @@
   <a href="mailto:petcuiulian@icloud.com"><picture><source media="(min-width: 941px) and (max-width: 1279px)" srcset="assets/profile/key-email-small-light.svg"><source media="(min-width: 790px) and (max-width: 940px), (min-width: 505px) and (max-width: 650px)" srcset="assets/profile/key-email-dark.svg 1.02x"><source media="(max-width: 789px)" srcset="assets/profile/key-email-small-dark.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/profile/key-email-dark.svg"><img src="assets/profile/key-email-light.svg" alt="Email"></picture></a>
 </p>
 
-I’m Iulian, an **AI product builder** in Timișoara, Romania. I’ve spent **6+ years in finance operations at Bosch**, and I build Windows and web apps with AI coding agents. I decide what each app should do, split the work between the agents, test what happens when things go wrong and choose what ships.
+I’m Iulian, an **AI product builder** in Timișoara, Romania. I’ve spent **5+ years in finance operations at Bosch**, and I build Windows and web apps with AI coding agents. I decide what each app should do, split the work between the agents, test what happens when things go wrong and choose what ships.
 
 I estimate that my billing, invoice tracking and reconciliation tools save **2,000+ hours a year** in total. I also have a BSc in Applied Computer Science.
 
