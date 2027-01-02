@@ -62,21 +62,21 @@ I wrote the first version myself in Excel VBA. It’s now a native Windows app i
 
 ## Terafolio
 
-[Terafolio](https://github.com/iulian880/terafolio) is an app psychotherapists use to run their practice, now in beta. It works offline and encrypts session notes on the device, so the server can’t read them. It’s built with React, TypeScript, Hono and PostgreSQL.
+[Terafolio](https://iulianpetcu.ro/work/terafolio) is an app psychotherapists use to run their practice, now in beta. It works offline and encrypts session notes on the device, so the server can’t read them. It’s built with React, TypeScript, Hono and PostgreSQL.
 
 <p>
-  <a href="https://github.com/iulian880/terafolio#when-two-devices-edit-the-same-note"><picture>
+  <a href="https://iulianpetcu.ro/work/terafolio#simulation"><picture>
     <source media="(max-width: 1023px)" srcset="assets/profile/merge-phone.svg">
     <source media="(prefers-color-scheme: dark)" srcset="assets/profile/merge-dark.svg">
     <img src="assets/profile/merge-light.svg" width="100%" alt="One note, two devices. Both versions survive. A note is edited on a laptop that is offline and on a phone. The server only stores encrypted text. The therapist keeps one version, takes the other or combines both, and the same result reaches both devices.">
   </picture></a>
 </p>
 
-**[See it in three screenshots](https://github.com/iulian880/terafolio#when-two-devices-edit-the-same-note)** · [See the test](https://github.com/iulian880/terafolio/blob/b3511facce17952f658e15d319792e7c14db9a9f/apps/e2e/tests/offline-provisional-conflict.spec.ts#L50) · [Read the merge code](https://github.com/iulian880/terafolio/blob/main/apps/web/src/sync/merge.ts)
+**[Try the simulation](https://iulianpetcu.ro/work/terafolio#simulation)** · [See it in the app](https://iulianpetcu.ro/work/terafolio#demo) · [Read the case study](https://iulianpetcu.ro/work/terafolio#case-study)
 
 ## How I work with AI agents
 
-1. **I write down what the app must do.** The [first Terafolio brief](https://github.com/iulian880/terafolio/blob/main/docs/superpowers/specs/2026-12-13-terafolio-v2-requirements.md) covers encryption, offline work and the screens. It’s in Romanian.
+1. **I write down what the app must do.** The first Terafolio brief covers encryption, offline work and the screens.
 2. **I ask what happens when it fails.** What if the app stops while SAP is saving? What if two devices edit the same note?
 3. **Agents write the code and the tests.** The tests cover cases like [an undo that would erase newer work](https://github.com/iulian880/finance-os/blob/d17a12410fb4cce23cc9859fcc277e389f1d1cc5/tests/FinanceOS.Data.Tests/TaskServiceTests.cs#L465) and [an order that timed out but went through](https://github.com/iulian880/tgmt5/blob/190c0a749b4782a0e8956401b6a9e2a98552d1b9/tests/test_engine.py#L157).
 4. **I decide what ships.** I choose which failures to test and what counts as proof. A Sapilot release is built only after all its tests pass.
@@ -98,7 +98,7 @@ Every morning, [a small script](https://github.com/iulian880/iulian880/blob/main
 | [**Finance&nbsp;OS**](https://github.com/iulian880/finance-os)<br>C#, WPF, SQLite | Plans finance deadlines and sends reminders even after you close it. If a task has changed since a batch edit, it won’t undo the batch, so the newer work stays. |
 | [**TGMT5**](https://github.com/iulian880/tgmt5)<br>Python, PySide6 | Turns trading messages into orders and holds the unclear ones for review. You can try it with a simulated broker. If a reply is late, it checks the broker’s records before it sends the order again. |
 | [**NotiRelay**](https://github.com/iulian880/noti-relay)<br>C#, .NET | Sends Teams messages, Outlook alerts and calendar reminders to your phone. If you missed some while it was closed, it asks whether to send them. |
-| [**Food&nbsp;Heals**](https://github.com/iulian880/food-heals)<br>React, TypeScript | A food ordering demo in English and Romanian. [Open the menu](https://food-heals.iulianpetcu.ro/), add a dish and switch language. Your bag stays the same. |
+| [**Food&nbsp;Heals**](https://iulianpetcu.ro/work/food-heals)<br>React, TypeScript | A food ordering demo in English and Romanian. [Open the menu](https://food-heals.iulianpetcu.ro/), add a dish and switch language. Your bag stays the same. |
 | [**Between&nbsp;Layers**](https://github.com/iulian880/between-layers-therapy-demo)<br>Astro, WebGL | Shows a website for a fictional therapy practice. [Put your own name on it](https://iulian880.github.io/between-layers-therapy-demo/#proiect) and pick the colors. |
 | [**Monster&nbsp;Slayer**](https://github.com/iulian880/monster-slayer)<br>React, Canvas | A timing game with the same challenge for everyone each day. [Play a duel](https://monster-slayer.iulianpetcu.ro/). |
 
