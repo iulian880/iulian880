@@ -12,7 +12,7 @@
 
 I work in finance at Bosch, in Order to Cash. Sapilot is the Windows app I designed and built to take a billing request from its ServiceNow ticket all the way to an invoice in SAP.
 
-**[Try the simulation and read the case study](https://iulianpetcu.pages.dev/work/sapilot)** · [Read my CV (PDF)](https://iulianpetcu.pages.dev/resume/Iulian-Petcu-CV-EN.pdf) · [See my other projects](https://iulianpetcu.pages.dev) · [Email me](mailto:petcuiulian@icloud.com)
+**[Try the simulation and read the case study](https://iulianpetcu.ro/work/sapilot)** · [Read my CV (PDF)](https://iulianpetcu.ro/resume/Iulian-Petcu-CV-EN.pdf) · [See my other projects](https://iulianpetcu.ro) · [Email me](mailto:petcuiulian@icloud.com)
 
 <p>
   <picture>
@@ -39,10 +39,10 @@ This is one of the four billing flows, step by step.
 Sapilot notes that it’s about to save before it saves. If it can’t prove what happened next, it stops and asks a person to look in SAP. After a crash, it asks even when it already has the number.
 
 <p>
-  <a href="https://iulianpetcu.pages.dev/work/sapilot#demo"><img src="assets/sapilot-v3/film.webp" width="100%" alt="A 37-second film made from real screens of the app. It lists what it will do, asks for one confirmation, stops at step 56, asks a person to check SAP, and shows the log."></a>
+  <a href="https://iulianpetcu.ro/work/sapilot#demo"><img src="assets/sapilot-v3/film.webp" width="100%" alt="A 37-second film made from real screens of the app. It lists what it will do, asks for one confirmation, stops at step 56, asks a person to check SAP, and shows the log."></a>
 </p>
 
-*Real screens of version 3 with demo data. No SAP system was connected. [Watch the film with playback controls](https://iulianpetcu.pages.dev/work/sapilot#demo).*
+*Real screens of version 3 with demo data. No SAP system was connected. [Watch the film with playback controls](https://iulianpetcu.ro/work/sapilot#demo).*
 
 ## One invoice, start to finish
 
@@ -105,6 +105,6 @@ The rules that matter are written down. The project has 20 architecture decision
 
 ---
 
-I’m open to remote roles across the EU and to hybrid work in finance automation or internal tools. [Read my CV](https://iulianpetcu.pages.dev/resume/Iulian-Petcu-CV-EN.pdf) or [email me](mailto:petcuiulian@icloud.com).
+I’m open to remote roles across the EU and to hybrid work in finance automation or internal tools. [Read my CV](https://iulianpetcu.ro/resume/Iulian-Petcu-CV-EN.pdf) or [email me](mailto:petcuiulian@icloud.com).
 
 If you copy the same data between systems every week, [tell me about it](mailto:petcuiulian@icloud.com).
